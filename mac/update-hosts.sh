@@ -2,7 +2,7 @@
 export PATH=/usr/bin:/bin:/usr/sbin:/sbin
 echo "=== Update started: $(date) ==="
 cd /usr/local/hosts-blocklist || exit 1
-git pull -q
+git checkout -q -- . && git pull -q
 
 # --- Instagram/TikTok viewer-site list from GitHub ---
 VIEWERS_URL="https://raw.githubusercontent.com/27rbkg5hrc-dotcom/viewer-blocklist/main/viewers.txt"
