@@ -1,0 +1,31 @@
+name: NextDNS denylist sync
+
+# Adds every site in viewers.txt to the phone's NextDNS profile denylist.
+# Only adds; never removes. See nextdns/sync_denylist.py.
+
+on:
+  push:
+    branches: [main]
+    paths: [viewers.txt]
+  schedule:
+    - cron: "37 11 * * *"   # every day, about 3:37 AM Pacific (winter) / 4:37 AM (summer)
+  workflow_dispatch: {}      # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nextdns-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add new sites to the NextDNS denylist
+        env:
+          NEXTDNS_API_KEY: ${{ secrets.NEXTDNS_API_KEY }}
+          NEXTDNS_PROFILE_ID: ${{ secrets.NEXTDNS_PROFILE_ID }}
+        run: python3 nextdns/sync_denylist.py
