@@ -2,6 +2,50 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-10 (daily run)
+
+### From the Google Doc
+
+Added 53 domains from the user's Google Doc "viewer-blocklist" (the "evening run" section added by another agent). No doc domains were skipped for the never-block list.
+
+- Instagram: bestiespy.com, getlurk.app, iganon.org, igrecent.com, insacret.io, insanony.com, instanav.io, instapv.com, instapv.net, katch.io, lurkrr.com, megastory.io, megastory.org, mystalk.com, mystalk.io, peekstories.com, picuki.me, pvstory.net, recentlyfollowed.io, spyfollr.com, storypv.com, theick.io.
+- TikTok: 1tiktokdownloader.com, cobalt.tools, expertsphp.com, keepvid.com, loader.to, media.io, purpendicular.eu, qload.info, save-froms.net, savefrom.download, savefrom.net, savett.cc, savett.online, savoclip.com, snapsave.cc, snapsave.onl, snaptik.co.com, snaptik.llc, snaptik.monster, snaptik.tech, snaptikt.net, tikoff.net, tikporter.com, tiktdownloader.com, tiktok-downloads.com, tiktok-video-downloader.com, tiktokdow.com, tikwiz.com, tikwm.com, toolz.dev, youtiktok.com.
+
+### From web searches
+
+Added 25 domains found in today's searches; each was opened and confirmed to have a viewer or downloader unless noted.
+
+Instagram:
+- fastdl.app: "instagram story downloader" result; Instagram story saver plus video, reels and photo downloaders.
+- hideviewer.com: "instagram private profile viewer" result; claims to show Instagram profiles, stories and posts without login.
+- insta-story-viewer.io: "instagram reels viewer" result; browser viewer for Instagram stories, posts and videos.
+- instaanonviewer.com: "instagram profile viewer anonymous free" result; no-login profile viewer showing posts, stories, reels and highlights.
+- instastoriesviewer.com: "instagram stalker" result; viewer for public Instagram stories, posts and reels.
+- instasupersave.com: "instagram story downloader" result; Instagram story and highlight downloader.
+- lurke.app: "ig story viewer" and "instagram highlights viewer" results; Instagram story viewer and downloader, plus reels and video downloaders.
+- muteview.com: "instagram highlights viewer" result; Instagram highlight viewer with story, reels and video downloaders.
+- posthero.ai: "instagram highlights viewer" result; anonymous Instagram highlight viewer (side tool on a social media site).
+- save-from-insta.com: "instagram story downloader" result; Instagram story, reels and video downloader.
+- storiesdown.co: "instagram stalker" result; anonymous Instagram story viewer and downloader.
+- toolzu.com: "instagram stalker" result; anonymous Instagram story and post viewer and video downloader (tool site).
+- viewri.com: "instagram reels viewer" and "tiktok stalker" results; Instagram reels viewer and downloader, also a TikTok viewer.
+
+TikTok:
+- ddtik.com: "tiktok story viewer without account" result; TikTok story viewer and downloader.
+- lurkly.eu: "anonymous tiktok viewer" result; anonymous viewer for TikTok profiles and videos.
+- spybroski.com: "tiktok story viewer without account" and "tiktok repost viewer" results; TikTok story and repost viewer with downloader.
+- tikdown.com: "tiktok mp4 download" result; TikTok video downloader.
+- tikflux.com: "tiktok story viewer without account" result; TikTok profile and video viewer and MP4 downloader.
+- tiklooker.com: "tiktok repost viewer" result (tiktoklooker.com redirects here); TikTok repost viewer.
+- tiktoklooker.com: "tiktok repost viewer" result; redirects to tiklooker.com.
+- tikmate.cc: "tiktok downloader no watermark" and "tiktok mp4 download" results; TikTok video downloader.
+- tokghost.com: "tiktok viewer no account" result; TikTok profile and video viewer with downloader.
+- ttviewer.net: "anonymous tiktok viewer", "tiktok story viewer without account" and "tiktok repost viewer" results; titled as an anonymous TikTok profile, story and repost viewer (site did not load for checking).
+- viewoo.co: "tiktok story viewer without account" result; TikTok story, account and clip viewer.
+- viewtikstories.com: "tiktok profile viewer" and "tiktok repost viewer" results; TikTok profile and repost viewer with video downloader.
+
+Left for later days (25-per-day limit): savefrominternet.com, snaptik.com.pl and snaptik.ch (it redirects there), snaptik.vn, tikrapid.com, smdownloader.com, tikstory.net, tikstoryviewer.app, tokconnect.com, cleartok.io, omar-thing.site, alltikk.com, seetiktok.com, tryadlicio.com, anonymousamericans.com, bitchipdigital.com, ttanonviewer.com, igcomment.com, fluxgrowth.io, linkedradar.com, instory.uno, storyigviewer.com, igprivateviewer.com, rizzyview.com, profileviewer.in, socialspy.org, viewprivateprofiles.info, instaprivateviewer.com, stalkerinsta.com.
+
 ## 2026-12-09 (Google Doc import)
 
 Added 29 domains from the user's Google Doc "viewer-blocklist", where other AI agents record sites they find. Sites appearing in both its Instagram and TikTok sections are filed under Instagram.
