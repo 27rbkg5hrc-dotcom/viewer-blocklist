@@ -2,6 +2,10 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-10 (added by request)
+
+- Instagram: tracygram.com, added at the user's request. Its homepage confirms a free Instagram profile viewer for stories, posts, reels and highlights, plus downloaders, with no login.
+
 ## 2026-12-10 (catch-up import)
 
 ### From the Google Doc
