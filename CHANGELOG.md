@@ -2,6 +2,13 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-09 (late night)
+
+Added 72 domains from the user's own list of viewer and downloader sites that were not yet here.
+
+- Instagram: anonstories.com, anonyig.net, anonyig.org, byviewer.com, followspy.ai, ghostpeek.io, glassagram.com, glassagram.org, gramhir.com, gramhir.pro, greatfon.com, greatfon.io, iganon.com, iganony.cc, iganony.com, iganony.io, imginn.io, imginn.net, imginn.org, insacret.com, insmask.com, insta-stories-viewer.com, insta-stories.io, instanav.com, instanavigation.app, instanavigation.com, instanonimo.com, instapv.io, instapv.works, isnoop.com, lastfollower.com, megastory.com, mollygram.com, peekviewer.com, penguinradar.com, pv-story.com, pvstory.com, savestories.app, smihub.com, snoopreport.com, stealthgram.com, stealthgram.io, stealthgram.net, stealthpeek.com, storieanonimo.it, storiesdown.com, storiesig.com, storiesig.net, storiesig.us, story-navigation.com, storynavigation.com, storysaver.net, theinstanavigation.com.
+- TikTok: claptik.com, claptools.com, musicaldown.com, savetik.co, snapany.com, snaptik.app, ssstik.io, storiesfly.com, tik.observer, tikdownloader.io, tiklook.com, tikmate.app, tikstories.com, tiktok.com, tiktokio.com, tmate.cc, ttdownloader.com, ttkit.org, ttviewer.org.
+
 ## 2026-12-09 (night)
 
 The user widened the goal: block any site that shows Instagram or TikTok posts, including downloaders and sites whose viewer or downloader is a side tool.
