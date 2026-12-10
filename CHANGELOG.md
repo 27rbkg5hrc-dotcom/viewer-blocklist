@@ -2,6 +2,15 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-10 (catch-up import)
+
+### From the Google Doc
+
+Added every remaining domain from the user's Google Doc "viewer-blocklist" that was not yet on the list (116 domains). The daily run's 100-domain limit had left some behind, and several sections were added to the doc after the morning run. No doc domains were skipped for the never-block list. Subdomains given without "www." in the doc are blocked as written.
+
+- Instagram (50): accountviewer.org, adaptlypost.com, anonimostories.com, anonpeek.com, bolta.ai, bridgly.app, captapi.com, doctransgpt.com, dolphinviewer.com, dolphinviewer.net, dreamwakers.org, footprintiq.app, frontendgeek.com, goomview.com, goonview.com, gwaa.net, igtrackr.com, igviewer.com, insta-editor.com, instaninja.net, instaradar.app, instastoryviewer.io, izoomer.app, lookfluence.com, methodmi.com, nerforth.com, nerlorth.com, nuelink.com, owlglance.com, pathsocial.com, pictame.com, pikory.com, pipefetch.com, postquick.ai, protonviewer.com, save-free.com, saveclipx.com, savenext.app, scaninsta.com, scrapier.io, slidesigma.com, submagic.co, swioz.com, tareno.co, thegullahsociety.com, themerox.com, views4you.com, weareiu.com, webstagram.org, zeemo.ai.
+- TikTok (66): buythefollows.com, calenderify.com, celebian.com, claptik.online, commentgrid.com, commentpicker.com, creatorcrawl.com, ego.app, eulerstream.com, glimtok.com, kolsprite.com, lite.ego.app, mavekite.com, nicheprowler.com, petdii.com, profileri.com, repostview.com, snaptik.pro, socialcrawl.dev, socialfetch.dev, ssstik.link, storyviewertools.com, techifio.com, tikbrowse.com, tikghost.ninja, tikiewer.com, tikpink.com, tikstoryamerica.com, tikt.com, tiktokstalker.com, tiktokview.online, tikvid.io, tikvideo.app, tikview.io, tikvoya.com, tikytoky.com, tokcounter.com, tokgauge.com, tokportal.com, tokvade.com, tokvade.org, tokvoice.com, tools.buythefollows.com, tryadlicio.com, ttdown.site, ttok.com, ttok.io, ttonlineviewer.com, ttpeek.com, ttrepost.com, ttsave.app, ttsnap.xyz, ttvideodownload.net, ttviewer.app, user-searcher.com, vdl.toolsaid.com, vdown.me, veed.io, vidau.ai, videodownloader.so, videotik.download, vidnice.com, viewtik.net, viewtikstory.com, web.tiktosaveapp.com, xaller.com.
+
 ## 2026-12-10 (second daily run)
 
 ### From the Google Doc
