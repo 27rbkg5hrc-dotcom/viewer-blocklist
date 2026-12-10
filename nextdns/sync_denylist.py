@@ -71,7 +71,10 @@ def call(method, url, key, body=None):
         except urllib.error.HTTPError as e:
             text = e.read().decode(errors="replace")
             if e.code == 429 or e.code >= 500:
-                wait = 5 * (attempt + 1)
+                try:
+                    wait = max(int(e.headers.get("Retry-After", "0")), 5 * (attempt + 1))
+                except ValueError:
+                    wait = 5 * (attempt + 1)
                 print(f"  NextDNS said {e.code}, waiting {wait}s and retrying")
                 time.sleep(wait)
                 continue
@@ -128,12 +131,22 @@ def main():
         missing = missing[:MAX_ADDS_PER_RUN]
 
     added, failed = [], []
-    for d in missing:
+    start = time.time()
+    for n, d in enumerate(missing, 1):
+        if time.time() - start > 20 * 60:
+            print(f"Stopping after 20 minutes to stay under GitHub's time limit; "
+                  f"{len(missing) - n + 1} sites are left for the next run.")
+            break
         status, body = call("POST", API.format(profile=profile), key, {"id": d, "active": True})
         if 200 <= status < 300 and not body.get("errors"):
             added.append(d)
+            print(f"[{n}/{len(missing)}] added {d}")
         else:
             failed.append(f"{d} (HTTP {status}: {body})")
+            print(f"[{n}/{len(missing)}] FAILED {d} (HTTP {status})")
+            if status == 0:
+                print("NextDNS keeps refusing requests; stopping. The next run continues from here.")
+                break
         time.sleep(PAUSE)
 
     print(f"\nAdded {len(added)} sites to the NextDNS denylist:")
