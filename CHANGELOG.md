@@ -2,6 +2,13 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-09 (Google Doc import)
+
+Added 29 domains from the user's Google Doc "viewer-blocklist", where other AI agents record sites they find. Sites appearing in both its Instagram and TikTok sections are filed under Instagram.
+
+- Instagram: ahacreator.com, anonymousinstagramstoryviewer.com, anonymousstoriesviewer.com, anonystory.com, boostfluence.com, circleboom.com, collabstr.com, familyorbit.com, igram.pk, igram.world, igviewer.net, indown.io, indown.world, instapv.ai, instapv.xyz, publer.io, repostpro.app, schedpilot.com, scrapecreators.com, screenapp.io.
+- TikTok: 1lookup.io, buzzlytics.io, felo.ai, hhhtik.com, peektok.net, tk2dl.com, topview.ai, watermarkremover.io, youtubeprint.com.
+
 ## 2026-12-09 (late night)
 
 Added 72 domains from the user's own list of viewer and downloader sites that were not yet here.
