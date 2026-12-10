@@ -2,6 +2,50 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-10 (second daily run)
+
+### From the Google Doc
+
+Added 100 domains from the user's Google Doc "viewer-blocklist" (the daily limit), mostly from the "New sites found Dec 10, 2026" section. No doc domains were skipped for the never-block list. 33 further new doc domains are left for a later run (tiktokstalker.com through xaller.com in the Dec 10 TikTok list, and the 8 domains in the Dec 10 Google Gemini section).
+
+- Instagram (42): 4ins.top, allclips.cloud, budgetpixel.com, clipdown.cloud, downgram.co, downloader4insta.com, downloadgram.net, downloadgram.org, dpzoom.com, fastvideossave.com, gramfetch.com, gramfetchr.com, igram.site, igtvloader.com, insta-downloader.xyz, instadownload.net, instadownloader.org, instadp.com, instadp.dev, instagramsave.com, instamidia.com, instaoffline.net, instasave.website, instasaveonline.com, instavideosave.com, instavideosave.net, instaview.app, iqsaved.com, isave.video, myvid.download, profiledp.com, reelsave.app, save-o-gram.com, saveclip.app, savefrominsta.com, saveinsta.com, snapinsta.ai, snapinsta.im, speakapp.com, storyviewer.ai, trackmedia.app, videosdownloader.net.
+- TikTok (58): analisa.io, brainans.com, bravedown.com, downloaderi.com, downloadvideotik.com, exolyt.com, gettikvideo.com, godofpanel.com, instatik.online, klipgrab.com, laoou.app, lovetik.com, memories.ai, navid.me, netus.ai, noxinfluencer.com, nzltik.com, onlinetik.com, privatetiktok.com, retrievetik.com, savetik.net, savingtik.online, smallseotools.com, snagtik.com, snapsave.app, snaptik.fit, snaptik.gd, snaptik.kim, snaptik.life, snaptik.me, snaptik.net, snaptik.sc, snaptik.vn, snaptikt.com, snapvid.net, ssstik.com, ssstik.net, ssstiksnap.net, ssstiktok.tv, ssstoks.com, stikvid.com, tikbros.com, tikdown.net, tikdownload.app, tikdownloader.net, tikdownloader.org, tikio.com, tiklocker.com, tikmate.online, tikrapid.com, tiksave.io, tikstoryview.com, tiktkdownload.com, tiktkviewer.com, tiktok-downloader.pl, tiktok-video-download.com, tiktokdown.co, tiktokdownload.online.
+
+### From web searches
+
+Added 25 domains (the daily limit) found in today's searches; each result page was opened and confirmed.
+
+Instagram:
+- aisa.one: "instagram video downloader" result; Instagram Reels/video and TikTok video downloaders (tool site).
+- fluxgrowth.io: "instagram reels viewer" result; Instagram Reel and post viewer (growth-tool site).
+- igcomment.com: "instagram highlights viewer" result; viewer/downloader for Instagram stories, posts, reels and highlights, plus a TikTok post downloader.
+- igprivateviewer.com: "instagram private profile viewer" result; Instagram profile, story and highlight viewer with reels/photo downloader.
+- igspy.click: "instagram private profile viewer" result; claims to show photos and videos from any Instagram profile.
+- instagram.gwaa.net: "instagram private profile viewer" result; Instagram profile, story, highlight and post viewer and downloader (subdomain blocked, not all of gwaa.net).
+- instaspy.ai: "instagram story viewer no login" result; Instagram story, highlight and profile viewer with story and reels downloaders.
+- profileviewer.in: "instagram private profile viewer" result; advertises viewing Instagram profiles, photos and stories.
+- rizzyview.com: "instagram private profile viewer" result; Instagram profile, story, reels and highlights viewer and downloader.
+- savefrominternet.com: "tiktok video downloader" result; TikTok downloader plus Instagram Reels and post downloaders.
+- smdownloader.com: "tiktok mp4 download" result; TikTok video downloader plus Instagram video and Reels downloaders.
+- socialspy.org: "instagram private profile viewer" result; Instagram story, reel and account viewer plus a TikTok profile viewer.
+- storyigviewer.com: "see instagram without account" result (guide page on a viewer site); Instagram story, highlight, profile, post and reels viewer and story downloader.
+
+TikTok:
+- alltikk.com: "watch tiktok without app" result; TikTok video viewer, profile viewer and downloader.
+- anonymousamericans.com: "tiktok stalker" result; TikTok profile/video viewer and downloader (tool page on a broader site).
+- bitchipdigital.com: "tiktok stalker" result; TikTok profile and recent-video viewer with downloads (tool page on an agency site).
+- cleartok.io: "tiktok repost viewer" result; TikTok repost viewer and post viewer.
+- omar-thing.site: "tiktok repost viewer" result; TikTok reposts/posts viewer, story viewer and video downloader.
+- seetiktok.com: "watch tiktok without app" result (home.seetiktok.com); plays TikTok videos in the browser by swapping the domain in a TikTok link.
+- tiker.io: "tiktok story viewer without account" result; TikTok story viewer and story/slideshow downloaders.
+- tikstory.net: "tiktok story viewer without account" result; TikTok story, video and profile viewer and downloader.
+- tikstoryviewer.app: "tiktok story viewer without account" result; TikTok story viewer with MP4 downloads.
+- tikviz.com: "tiktok story viewer without account" result; TikTok story, video and profile viewer and downloader.
+- tokconnect.com: "tiktok repost viewer" result; TikTok repost viewer and profile viewer showing recent posts.
+- ttanonviewer.com: "urlebird alternative" result; TikTok video downloader, profile viewer and story viewer.
+
+Further leads left for a later run: instaprivateviewer.com (could not open its homepage), dev-tiktok.einzzcookie.org (site refused fetching), stalkerinsta.com (unchecked).
+
 ## 2026-12-10 (daily run)
 
 ### From the Google Doc
