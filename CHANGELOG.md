@@ -2,6 +2,44 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-11
+
+### From the Google Doc
+
+Added 14 domains from the user's Google Doc "viewer-blocklist" (the Dec 11 Meta Muse and Google Gemini sections). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (12): contentstudio.io, imglookup.com, instafinsta.app, izoomyou.com, momentsave.app, mysocialsaver.com, smoothdownloader.com, socialapis.io, socialchamp.com, vidsaver.io, vidssave.com, y2down.cc.
+- TikTok (2): creatok.ai, ttsaves.com.
+
+### From web searches
+
+Added 21 domains found in today's searches. Most first-page results were already on the list.
+
+Instagram:
+- followbell.com: in "anonyig storiesig new site moved 2026" (rename search); its AnonyIG-alternative page offers an anonymous viewer for a public profile's posts, stories and highlights.
+- getunfollowerstracker.com: "instagram reels viewer" result; working Instagram Reels viewer with MP4 save button.
+- gramiewer.com: "instagram profile viewer" result; Instagram profile, post, story, highlight and reels viewer with download button.
+- instasaver.io: "insta story viewer anonymous" result titled "Instagram Anonymous Story Viewer - Insta Saver" (page blocks automated fetching, so not opened).
+- linkedradar.com: "instagram story downloader" result; Instagram story downloader, no login.
+- peekdapp.com: in "anonyig storiesig new site moved 2026"; Peekd's site has an anonymous Instagram story viewer (web app at app.peekdapp.com).
+- socialdeck.ai: "instagram reels viewer" result; Instagram Reels viewer and downloader.
+- stalkerinsta.com: "instagram stalker" result; anonymous Instagram story viewer and downloader.
+- storistalker.com: "instagram stalker" result; Instagram story, highlight, photo and video viewer and downloader.
+- viewhighlights.com: "instagram highlights viewer" result; views public Instagram highlights without sign-in.
+
+TikTok:
+- creatop.ai: "tiktok mp4 download" result; TikTok video downloader (watermark-free MP4).
+- flixier.com: "tiktok mp4 download" result; TikTok-to-MP4 tool imports a TikTok link and exports the video.
+- notube.net: "tiktok mp4 download" result; TikTok video downloader (MP4/MP3).
+- snaptik.ch: the site snaptik.com.pl redirects to (SnapTik TikTok downloader); page could not be opened directly.
+- snaptik.com.pl: "tiktok mp4 download" and "snaptik new domain tiktok downloader 2026" result; SnapTik TikTok downloader (redirects to snaptik.ch).
+- snaptik.nu: "tiktok mp4 download" result; SnapTik TikTok video downloader.
+- snaptik.org: "snaptik new domain tiktok downloader 2026" result; SnapTik TikTok video downloader.
+- snaptikv.si: "snaptik new domain tiktok downloader 2026" result titled "SnapTik - Download TikTok Videos Without Watermark"; currently redirects elsewhere, included so it stays blocked.
+- tikviewer.com: named as a TikTok profile/video viewer and downloader in the videoproc.com review from the "urlebird alternative" search.
+- tokgoon.com: "tiktok profile viewer" result; TikTok profile and video viewer.
+- vervox.app: "tiktok mp4 download" result; TikTok video downloader.
+
 ## 2026-12-10 (added by request)
 
 - Instagram: tracygram.com, added at the user's request. Its homepage confirms a free Instagram profile viewer for stories, posts, reels and highlights, plus downloaders, with no login.
