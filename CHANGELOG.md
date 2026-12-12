@@ -2,6 +2,40 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-12
+
+### From the Google Doc
+
+Added 28 domains from the user's Google Doc "viewer-blocklist" (the Dec 12 Meta Muse and Google Gemini sections). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (22): apify.com, blastup.com, captionrich.com, dotsave.app, downburg.com, dredown.com, hushory.com, ig.media, igdl.app, ignony.com, igviewr.com, instafollowers.co, instavideosaver.net, pvgram.com, reepl.io, sandbase.ai, saveinst.app, socialdownloader.space, stealthgram.app, stealthgram.online, storiesig.org, tiktap.app.
+- TikTok (6): savenomark.com, ssstikok.store, taletok.io, tikdownloader.dev, tikloapp.com, ytddownloader.com.
+
+### From web searches
+
+Added 17 domains found in today's searches. Most first-page results were already on the list.
+
+Instagram:
+- instaprivateviewer.com: "instagram private profile viewer" result titled "Private Instagram Viewer — View Private Instagram Profiles & Stories Anonymously" (page shows no readable text to automated fetching).
+- saveig.app: "storydownloader.app saveigs instagram story downloader" result; Instagram story downloader page (site could not be opened directly).
+- snap-insta.to: "snapinsta new domain instagram downloader 2026" (rename search); SnapInsta downloader for Instagram videos, reels, stories and highlights.
+- snapinst.to: "snapinsta.app instagram video downloader" (rename search); Snapinsta Instagram video, reels and story downloader.
+- snapinsta.guru: same search, titled "Snapinsta - Download Instagram Video, Reels, Story online"; currently says the service is unavailable, included so it stays blocked.
+- snapinsta.vn: same search; Snapinsta Instagram video, photo, reels and story downloader.
+- snapinsto.org: same search; SnapInsta Instagram video, reels, photo and story downloader.
+- storiins.com: "instagram highlights viewer" result; viewer for a public profile's Instagram highlights and stories.
+- storydownloader.app: named in the techgyd.com review from the "imginn alternative" search; Instagram story viewer and downloader.
+- unfollowcheck.com: "instagram profile viewer" result; its profile viewer shows a public profile's posts, reels, stories and highlights.
+
+TikTok:
+- snaptik.gdn: "snaptik new site tiktok downloader 2026 working domain" (rename search, artdaily.cc article); SnapTik TikTok video downloader.
+- snaptikk.pro: same search; TikTok video downloader without watermark.
+- ssstiktok.gold: "ssstik new domain tiktok downloader moved" (rename search); TikTok MP4/MP3 downloader.
+- ssstiktok.org: same search; sssTikTok TikTok video downloader.
+- sssstiktok.org: same search; redirects to a TikTok downloader on tiktokio.world.
+- tiktokio.world: the site sssstiktok.org redirects to (TikTok downloader page /ssstiktok).
+- tokviewer.net: "tiktok repost viewer" result titled "Tiktok Repost Viewer online Anonymously" (page could not be opened).
+
 ## 2026-12-11
 
 ### From the Google Doc
