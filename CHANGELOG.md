@@ -2,6 +2,36 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-13
+
+### From the Google Doc
+
+Added 42 domains from the user's Google Doc "viewer-blocklist" (the Dec 13 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (28): 4kdownload.com, andadownloader.com, creatorcreator.app, downly.aviralyadav.dev, dpinsta.com, embedsocial.com, fetchlify.com, fluxnote.io, igpvstory.com, igstoryviewers.com, insta-stories-view.com, instadp.io, instastoriesview.com, instastory.app, kapwing.com, reelsdown.app, socialdawn.com, socialtap.dev, storiesdown.net, studio.listnr.ai, toolsti.com, toolzin.com, twicsy.com, umobix.com, unfollowertrack.com, verniera.com, xmobi.com, xnspy.com.
+- TikTok (14): a-z.tools, blog.toolmasterpro.com, focustik.com, freetik.co, freetools.im, listnr.ai, museedelamode.ca, repeatpost.com, scrapeeverything.com, storyclone.com, tikviewer.org, tokbackup.com, tokviewr.com, tubepull.com.
+
+### From web searches
+
+Added 13 domains found in today's searches. Most first-page results were already on the list.
+
+Instagram:
+- indown.ai: "instagram video downloader" result; InDown Instagram video, reels, story and photo downloader.
+- private-account-viewer-online.netlify.app: "instagram private profile viewer" result titled "Instagram Private Profile Viewer" (page could not be opened).
+- socialfollower.co.uk: "instagram highlights viewer" result; follower-selling service with a free Instagram highlights viewer by username.
+- socialz.ai: "instagram stalker" result (its blog article); site has Instagram story viewer, story downloader and video downloader tools.
+- trymypost.com: "anonymous tiktok viewer" result; anonymous TikTok profile viewer, plus Instagram viewer and highlights viewer tools.
+- viiewerr.com: "instagram highlights viewer" result; Instagram highlights viewer, also has a TikTok viewer.
+
+TikTok:
+- dev-tiktok.einzzcookie.org: "tiktok stalker" result titled "TikTok Stalker - Free TikTok Tool" (page blocks automated fetching).
+- home.seetiktok.com: "watch tiktok without app" result; See TikTok landing page for watching TikTok videos without the app (seetiktok.com was already listed).
+- minsocial.com: named in the ytsaver.net "urlebird alternative" article; found with "tiktoklooker minsocial tiktok viewer site"; online TikTok viewer and video downloader.
+- socialcal.app: "watch tiktok without app" result (its blog article); site has a TikTok downloader tool.
+- theurlebird.com: "urlebird new domain tiktok viewer moved" (rename search); UrleBird TikTok viewer and downloader.
+- tiklooker.pages.dev: same TikTokLooker search; titled "TikToklooker - Free Private TikTok Account Viewer".
+- ytsaver.net: "urlebird alternative" result; YT Saver downloader app with a TikTok downloader, also downloads Instagram.
+
 ## 2026-12-12
 
 ### From the Google Doc
