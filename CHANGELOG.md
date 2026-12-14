@@ -2,6 +2,30 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-14
+
+### From the Google Doc
+
+Added 16 domains from the user's Google Doc "viewer-blocklist" (the Dec 14 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (12): 9xbuddy.pro, creatorflow.so, duplichecker.com, extracto.cloud, igram.io, inssist.com, saveinsta.app, savethevideo.com, snapinsta.app, tools.atlyxenstudios.com, vcows.net, yespotato.com.
+- TikTok (4): domhaul.com, fromtik.net, socialscrape.dev, tokplex.com.
+
+### From web searches
+
+Added 7 domains found in today's searches. Most first-page results were already on the list.
+
+Instagram:
+- anonimostory.com: "anonyig storiesig new site instagram story viewer mirror" (rename search); its StoriesIG page is an anonymous Instagram story and highlights viewer and downloader.
+- peekstoryviewer.com: same rename search; PeekStory anonymous Instagram story viewer with an Instagram viewer tool.
+- reeligram.com: "instagram reels viewer" result; viewer for public Instagram reels and profiles with a download button.
+- savevid.net: "instagram story downloader" result; Instagram story downloader.
+
+TikTok:
+- anontik.com: "anonymous tiktok viewer" result; AnonTik anonymous TikTok profile, repost and story viewer and video downloader.
+- snaptiktok.to: "snaptik new domain tiktok downloader" (rename search); SnapTikTok TikTok video downloader.
+- ssstikviewer.com: "tiktok viewer no account" result; TikTok profile, video and story viewer with a downloader.
+
 ## 2026-12-13
 
 ### From the Google Doc
