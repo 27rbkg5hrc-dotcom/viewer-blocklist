@@ -2,6 +2,44 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-15
+
+### From the Google Doc
+
+Added 16 domains from the user's Google Doc "viewer-blocklist" (the Dec 15 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (16): getbluma.com, hhhins.com, instastoryviewer.com.co, noadsdl.com, reeldownloader.app, scrapersocial.com, shadowly.app, snapinstadl.com, snaptok.org, socialvids.net, storiesdown.io, storiesdown.org, storygrab.app, tryinstaviewer.com, virev.ai, yedmi.com.
+
+### From web searches
+
+Added 22 domains found in today's searches. Most first-page results were already on the list.
+
+Instagram:
+- 4kstogram.com: named in the techcult.com review from the "picuki alternative" search; home of 4K Stogram, a desktop app that downloads Instagram photos, videos and stories (site not opened; confirmed from reviews).
+- anonimogram.com: "picnob pixnoy pixwox new domain instagram viewer" (rename search); anonymous viewer for public Instagram profiles, posts, reels and highlights.
+- anonygram.com: "anonimogram anonymous instagram story viewer" result; viewer for Instagram stories, highlights, posts and reels.
+- dropzap.digital: "ssstik snaptik new domain tiktok downloader December 2026" (rename search); titled "DropZap — Free Instagram, TikTok & Facebook Downloader" (page could not be opened).
+- hlms.app: "picnob pixnoy pixwox new domain instagram viewer" result; has an anonymous Instagram story viewer.
+- instadlp.com: "instagram reels downloader online" result; Instagram reels, video and photo downloader.
+- instalooker.org: named in the techcult.com review; claims to view and export photos and videos from private Instagram profiles.
+- instasaved.net: "navigationinsta.com instavade.net instagram story viewer" result; Instagram story viewer and downloader, also reels, photos and videos.
+- instaxyz-com.mutawakkil.com: linked in the techcult.com review as the InstaXYZ Instagram viewer (page could not be opened).
+- instaxyz.com: "watchinsta.com instalooker.org instaxyz instagram viewer" result titled "Instagram Web Viewer" (page could not be opened).
+- navigationinsta.com: named in the igdetective.com 2026 viewer review as a live clone of InstaNavigation (not opened).
+- navigationinsta.net: "navigationinsta.com instavade.net instagram story viewer" result; views and downloads Instagram stories and profiles.
+- picuki.io: named in the igdetective.com review as loading a Picuki-branded viewer interface (not opened).
+- smihub.io: named in the igdetective.com review as the one SmiHub-named domain that still shows a viewer (not opened).
+- stalkstory.com: "storiesig storiesdown new address anonymous story viewer 2026" (rename search); anonymous viewer for Instagram and TikTok profiles, posts and stories.
+- viewprivateprofiles.com: "instagram private profile viewer" result; offers viewing of Instagram stories, reels and photos by username.
+- viewprivateprofiles.info: same search; same kind of tool.
+- watchinsta.com: linked in the techcult.com review as an Instagram viewer (page could not be opened).
+
+TikTok:
+- betterutils.com: named in the bitbrowser.net downloader review (rename search) and found with "betterutils tiktok video downloader"; multi-tool site with a TikTok video downloader (page not opened).
+- noteburner.com: "watch tiktok without app" result; offers a TikTok downloader app with a built-in TikTok web player.
+- ssstik.it: "ssstik snaptik new domain tiktok downloader December 2026" (rename search); TikTok video downloader.
+- tikstoriesviewer.com: "tiktok story viewer without account" result; TikTok story, profile and repost viewer.
+
 ## 2026-12-14
 
 ### From the Google Doc
