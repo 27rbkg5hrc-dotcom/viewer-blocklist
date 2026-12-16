@@ -2,6 +2,39 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-16
+
+### From the Google Doc
+
+Added 26 domains from the user's Google Doc "viewer-blocklist" (the Dec 16 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (24): anonypeek.com, clipdeck.io, clipssaver.com, downloader.im, hitpaw.com, icandl.com, insta-pfp.com, instadownr.com, instagram-story-download.net, instatools.net, mohamedgado.com, online.hitpaw.com, peekghost.com, postreadygo.com, reelcatch.app, savenova.site, snapwc.com, sstik.top, tools.trendsee.io, videoflows.dev, videosaver.app, videosaver.vercel.app, videossaver.com, web.recreate.video.
+- TikTok (2): ssstiktok.dev, tiktokphotodownloader.com.
+
+### From web searches
+
+Added 16 domains found in today's searches. Most first-page results were already on the list. "Not opened" means the site itself could not be checked and the entry rests on the page that names it.
+
+Instagram:
+- greatfon.net: named in the megri.com viewer review ("dumpor greatfon gramhir new site name" search) as an independently run GreatFon viewer (not opened; igdetective.com found it offline in August 2026).
+- insta-story-viewer.pl: linked in the softwaretestinghelp.com TikTok viewer review ("tikviewer urlebird new domain" search); InstaStory Viewer with a TikTok downloader page (not opened).
+- mystorysaver.com: named in the megri.com viewer review as an Instagram viewer (not opened).
+- qoob.co: linked in the techgyd.com and geekextreme.com reviews ("imginn alternative" search); home of Qoob Stories, which views and downloads Instagram stories, photos and videos (not opened; confirmed from reviews).
+- saveigs.com: linked in the techgyd.com review as the SaveIG Instagram downloader (not opened).
+- smihub.com.co: linked in the techgyd.com review as the SmiHub Instagram viewer (not opened).
+- snapdownloader.com: linked in the techgyd.com review as an Instagram downloader; desktop app (not opened).
+- snapins.ai: "snapinsta fastdl igram new domain" search (ahrefs.com competitor page); Snapins Instagram video downloader (not opened).
+- snapinsta.pro: linked in the vtsoftreview.com downloader review (same search) as SnapInsta (not opened).
+- statusdownloader.com: "instagram story downloader" result; opened, has an Instagram story downloader.
+- y2mate.biz: named in the newznav.com reel downloader comparison (same rename search) as an Instagram downloader (not opened).
+
+TikTok:
+- checkprofiles.com: "tiktok profile viewer" result; opened, shows public TikTok profiles and their latest videos.
+- snapvid.app: "tiktok downloader no watermark" result; opened, TikTok video, slideshow and story downloader, also Instagram.
+- ssstiktik.com: named in the socialatoz.com downloader review ("snaptik ssstik tikmate new domain" search) as a browser-based TikTok downloader (not opened).
+- tikup.me: same rename search; opened, TikTok video downloader.
+- tikviewer.app: "tikviewer urlebird new domain" result with an Urlebird viewer page (page could not be opened).
+
 ## 2026-12-15
 
 ### From the Google Doc
