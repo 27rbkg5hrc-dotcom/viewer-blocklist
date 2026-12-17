@@ -2,6 +2,47 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-17
+
+### From the Google Doc
+
+Added 16 domains from the user's Google Doc "viewer-blocklist" (the Dec 17 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (13): buzzoid.com, fastinsta.app, kipzo.app, off-l.in, picuki.app, recreate.video, savecontent.me, sipsip.ai, tapdl.com, toolifix.com, tools-soft.com, toolsfactory.app, viraldrop.ai.
+- TikTok (3): socialplug.io, tokchart.com, toolsaid.com.
+
+### From web searches
+
+Added 24 domains found in today's searches. Most first-page results were already on the list. "Not opened" means the site itself could not be checked and the entry rests on the page that names it.
+
+Instagram:
+- autopublix.com: "instagram photo carousel downloader" search; opened, downloads Instagram photos and carousels.
+- downreels.com: "instagram profile picture downloader" search; opened, Instagram reels, video, photo and story downloader.
+- dumpoir.com: linked in the uslifestylemag.com review ("imginn alternative" search) as the Dumpor Instagram viewer (not opened).
+- indownloader.app: "instagram profile picture downloader" search; opened, shows and downloads Instagram profile pictures.
+- insacret.org: named in the klupt.io viewer status list (Dumpor rename search); redirects to the viewer savestories.app (not opened).
+- online.fliflik.com: "instagram profile picture downloader" search; opened, has Instagram photo, reel, story and carousel downloaders and links a TikTok one.
+- profilepictureviewer.io: "instagram profile picture downloader" search; opened, shows and downloads Instagram profile photos.
+- reedown.com: "instagram photo carousel downloader" search; opened, downloads Instagram carousel photos and videos.
+- storiesig.website: linked in the digitah.com review (StoriesIG rename search) as a StoriesIG story viewer (not opened).
+- turboaitools.com: "instagram photo carousel downloader" search; opened, multi-tool site with an Instagram carousel downloader.
+
+TikTok:
+- allinonedownloader.com: linked in the filmora.wondershare.com TikTok downloader review (ssstik/snaptik rename search) (not opened).
+- en.savefrom.net: linked in the filmora.wondershare.com review; subdomain of savefrom.net with a TikTok downloader page, which the existing entry does not cover (not opened).
+- en1.savefrom.net: linked in the bitbrowser.net TikTok downloader review (same search); another savefrom.net subdomain with a TikTok downloader page (not opened).
+- imaiger.com: "tiktok photo slideshow downloader" search; opened, has a TikTok slideshow downloader.
+- premierely.io: "tiktok photo slideshow downloader" result titled "TikTok Slideshow Downloader - Save Photos + Sound" (page could not be opened).
+- savetiktok.to: "tiktok photo slideshow downloader" search; opened, TikTok slideshow and photo downloader.
+- sssstik.com: "tiktok slideshow viewer downloader" search; opened, TikTok slideshow and audio downloader.
+- ssstiktok.run: linked in the widsmob.com review (ssstik/snaptik rename search) as a TTDownloader page (not opened).
+- tikget.tech: "tiktok photo slideshow downloader" search; opened, downloads TikTok photos and slideshows.
+- tiktokfull.com: linked in the filmora.wondershare.com review as a TikTok downloader (not opened).
+- tikvidly.com: "tiktok slideshow viewer downloader" search; opened, downloads TikTok videos, photos, slideshows and stories.
+- tokstoryviewer.net: "tiktok story viewer without account" result; opened, views and downloads TikTok stories and photos.
+- vdtik.com: "tiktok photo slideshow downloader" search; opened, TikTok slideshow downloader.
+- viewanonymous.com: "tiktok stalker" result; opened, shows public TikTok profiles and recent videos with downloads.
+
 ## 2026-12-16
 
 ### From the Google Doc
