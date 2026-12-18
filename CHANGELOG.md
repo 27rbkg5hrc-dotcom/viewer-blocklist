@@ -2,6 +2,28 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-18
+
+### From the Google Doc
+
+Added 26 domains from the user's Google Doc "viewer-blocklist" (the Dec 18 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (21): anyvideodownloader.net, anyvideotool.com, api.handlehaul.com, api.sociallens.dev, downloader.to, downloaderso.com, f-d.app, famoid.com, goread.io, handlehaul.com, imageandvideodownloader.com, instastoryspy.io, picuki.tv, redditprofile.com, saveto.ai, savevidoo.com, sociallens.dev, storiesdown.dev, superviral.io, thereelsdownloader.com, viralyft.com.
+- TikTok (5): anyviddl.com, orcarouter.ai, risevity.io, snaptiktk.com, tik-vr-production.up.railway.app.
+
+### From web searches
+
+Added 5 domains found in today's searches. Nearly every first-page result of the standard searches was already on the list. "Not opened" means the site itself could not be checked and the entry rests on the search result.
+
+Instagram:
+- thesnapinsta.com: "snapinsta new site instagram downloader 2026" search; opened, Instagram reels, stories, IGTV, photo and profile picture downloader.
+
+TikTok:
+- gripvid.site: "ssstik musicaldown new mirror tiktok downloader" search; opened, hosts TikTok and Instagram downloaders.
+- musicallydown.me: same search, result titled "MusicallyDown: TikTok Video MP4 Downloader without Watermark" (not opened).
+- stiktokio.com: same search, result "Musically Down - Download TikTok Video Without Watermark Online" (not opened).
+- tikvue.app: "tiktok repost viewer" search; opened, TikTok repost and profile viewer plus video downloader.
+
 ## 2026-12-17
 
 ### From the Google Doc
