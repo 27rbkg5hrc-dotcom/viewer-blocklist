@@ -2,6 +2,29 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-19
+
+### From the Google Doc
+
+Added 17 domains from the user's Google Doc "viewer-blocklist" (the Dec 19 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (13): contentanchor.com, dfviewer.com, easydown.org, iodown.com, raptordownloader.com, reelsdl.net, saveinstant.app, skweezer.net, snagreels.com, spiderfoot.tools, stories-watch.io, stormlikes.com, ttget.com.
+- TikTok (4): dwtiktok.com, streamvi.com, tokupgrade.com, x2tiktok.com.
+
+### From web searches
+
+Added 6 domains found in today's searches. Nearly every first-page result of the standard searches was already on the list; the remaining new results were review or blog articles, or sites without a viewer or downloader, and were not added.
+
+Instagram:
+- instory.uno: "ig story viewer" search; opened, anonymous Instagram story viewer plus post, reels and carousel downloader.
+- insviewers.pages.dev: "Insstalker instagram story viewer" search; opened, Instagram story viewer for public profiles, no login (mirror of insviewers.com, already listed).
+- mollygram.com.in: "mollygram anonyig storiesig new site anonymous story viewer" search; opened, Mollygram anonymous Instagram story viewer and post downloader.
+- mollygram.one: same search; opened, Mollygram anonymous Instagram story viewer.
+- profilescan.net: "view instagram profile without account" search; opened, Instagram profile viewer showing public profiles' latest posts and reels.
+
+TikTok:
+- tiktokdownload.io: "tiktok video downloader" search; opened, TikTok video, photo and story downloader.
+
 ## 2026-12-18
 
 ### From the Google Doc
