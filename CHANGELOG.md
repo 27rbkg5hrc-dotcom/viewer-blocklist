@@ -2,6 +2,30 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-20
+
+### From the Google Doc
+
+Added 24 domains from the user's Google Doc "viewer-blocklist" (the Dec 20 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (22): autogram.dev, downloaderize.com, igfollowerexporter.com, imginnn.net, instaveil.com, luxa.org, maketoolz.com, owlstat.io, profilepicturepreview.com, savedock.pro, socialmediadownloader.app, ssstoryviewer.com, storiesinsta.com, storyviewerfree.com, storyviewly.com, viddown.net, vidown.app, vidsdown.com, wave.video, wavel.ai, youtubedownload.minitool.com, ytdownloaderhub.com.
+- TikTok (2): tapdownload.com, tiksave.com.
+
+### From web searches
+
+Added 7 domains found in today's searches. Most first-page results of the standard searches were already on the list. Sites that could not be confirmed (tikstoryviewer.net, bibliogram.art, instapdown.com, amoyshare.com), a growth service with no confirmed viewer tool (tokblaze.com), an X-only downloader (xtapdown.com) and blog-only review sites were not added.
+
+Instagram:
+- igstalker.com: "instagram stalker" search; opened, viewer for public Instagram stories, highlights, posts and reels with downloads, no login.
+- instapeeka.com: "imginn alternative" search; opened, Instagram story and highlights viewer and downloader, plus reels and tagged-posts viewers.
+
+TikTok:
+- blhole.com: "ssstik alternative" search; opened, multi-tool site with a TikTok downloader at /download/tiktok.
+- download-tktk-video.drummerduck.com: "ssstik alternative" search; opened, TikTok video and MP3 downloader without watermark (subdomain only).
+- downloaditik.com: "tiktok downloader no watermark" search; opened, TikTok MP4 and MP3 downloader.
+- tictoz.com: "ssstik alternative" search; opened, TikTok to MP4, MP3 and WAV download tools.
+- tiktapdown.com: "ssstik alternative" search; opened, TikTok video and MP3 downloader without watermark.
+
 ## 2026-12-19
 
 ### From the Google Doc
