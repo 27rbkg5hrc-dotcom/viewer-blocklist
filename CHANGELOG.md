@@ -2,6 +2,31 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-21
+
+### From the Google Doc
+
+Added 22 domains from the user's Google Doc "viewer-blocklist" (the Dec 21 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including igstoryviewer.to and tiktokio.world). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (14): api.fastsaver.io, artplayer.org, clipkoala.com, downloaders.co, fameox.com, fastsaver.io, getmymedia.com, igstoryviewer.io, instaprofileview.com, mcp.fastsaver.io, pounce.so, rapidapi.com, storiesbig.com, theick.art.
+- TikTok (8): careq.live, octohog.com, snaptik.net.pl, snaptik.tv, snaptik.tw, ssstiktok.art, ssstiktok.tech, vmake.ai.
+
+### From web searches
+
+Added 8 domains found in today's searches. Most first-page results of the standard searches were already on the list (pounce.so also showed up in "view instagram profile without account" and is counted as a doc import). Sites that could not be opened or confirmed (instantfiles.in, socialsave.online, picuki.net, picuki.cc, picuki.ws, trndinn.com), sites without a viewer or downloader (metrik.social, lastfollowed.com, elivestory.com, igprivateview.com, profileviewonline.net) and blog-only review sites were not added.
+
+Instagram:
+- apexgrab.com: named in a SaaSHub "Snap-Insta.app alternatives" list (search "sssinstagram snapinsta fastdl alternative new domain"); its Product Hunt listing confirms an Instagram and TikTok video downloader.
+- instaviewer.io: "instagram story viewer no login" search; opened, viewer for public Instagram stories, highlights, posts and reels, no login.
+- instdown.net: "instagram video downloader" search; opened, Instagram video, reels and story downloader.
+- profileviewer.app: "instagram profile viewer" search; opened, viewer for public Instagram profiles, posts, reels, stories and highlights.
+- vidiget.com: named in the same SaaSHub list; its AlternativeTo listing confirms an online Instagram video downloader.
+
+TikTok:
+- pockettok.com: "tiktok video downloader" search; opened, TikTok video, MP3 and slideshow downloader.
+- toltik.com: "tiktok mp4 download" search; opened, TikTok MP4 downloader.
+- viewtiktok.com: "tiktok story viewer without account" search; opened, anonymous TikTok story and profile viewer plus video downloader.
+
 ## 2026-12-20
 
 ### From the Google Doc
