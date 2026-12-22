@@ -73,6 +73,8 @@
 0.0.0.0 www.autopublix.com
 0.0.0.0 bestiespy.com
 0.0.0.0 www.bestiespy.com
+0.0.0.0 bigbangram.com
+0.0.0.0 www.bigbangram.com
 0.0.0.0 blastup.com
 0.0.0.0 www.blastup.com
 0.0.0.0 bolta.ai
@@ -195,6 +197,8 @@
 0.0.0.0 www.fastvideosave.net
 0.0.0.0 fastvideossave.com
 0.0.0.0 www.fastvideossave.com
+0.0.0.0 fb0t.com
+0.0.0.0 www.fb0t.com
 0.0.0.0 fetchlify.com
 0.0.0.0 www.fetchlify.com
 0.0.0.0 fluxgrowth.io
@@ -205,6 +209,8 @@
 0.0.0.0 www.followbell.com
 0.0.0.0 followspy.ai
 0.0.0.0 www.followspy.ai
+0.0.0.0 folwrs.com
+0.0.0.0 www.folwrs.com
 0.0.0.0 footprintiq.app
 0.0.0.0 www.footprintiq.app
 0.0.0.0 frontendgeek.com
@@ -267,6 +273,8 @@
 0.0.0.0 www.hushory.com
 0.0.0.0 icandl.com
 0.0.0.0 www.icandl.com
+0.0.0.0 ifollowtracker.com
+0.0.0.0 www.ifollowtracker.com
 0.0.0.0 ig.media
 0.0.0.0 www.ig.media
 0.0.0.0 iganon.com
@@ -377,6 +385,8 @@
 0.0.0.0 www.insta-navigation.com
 0.0.0.0 insta-pfp.com
 0.0.0.0 www.insta-pfp.com
+0.0.0.0 insta-save.net
+0.0.0.0 www.insta-save.net
 0.0.0.0 insta-stories-view.com
 0.0.0.0 www.insta-stories-view.com
 0.0.0.0 insta-stories-viewer.com
@@ -393,6 +403,8 @@
 0.0.0.0 www.instaanon.com
 0.0.0.0 instaanonviewer.com
 0.0.0.0 www.instaanonviewer.com
+0.0.0.0 instadl.org
+0.0.0.0 www.instadl.org
 0.0.0.0 instadlp.com
 0.0.0.0 www.instadlp.com
 0.0.0.0 instadownload.net
@@ -411,12 +423,16 @@
 0.0.0.0 www.instafinsta.app
 0.0.0.0 instafollowers.co
 0.0.0.0 www.instafollowers.co
+0.0.0.0 instagrab.app
+0.0.0.0 www.instagrab.app
 0.0.0.0 instagram-story-download.net
 0.0.0.0 www.instagram-story-download.net
 0.0.0.0 instagram.gwaa.net
 0.0.0.0 www.instagram.gwaa.net
 0.0.0.0 instagramsave.com
 0.0.0.0 www.instagramsave.com
+0.0.0.0 instalkr.com
+0.0.0.0 www.instalkr.com
 0.0.0.0 instalooker.org
 0.0.0.0 www.instalooker.org
 0.0.0.0 instamidia.com
@@ -533,6 +549,8 @@
 0.0.0.0 www.kapwing.com
 0.0.0.0 katch.io
 0.0.0.0 www.katch.io
+0.0.0.0 keesy.com
+0.0.0.0 www.keesy.com
 0.0.0.0 kipzo.app
 0.0.0.0 www.kipzo.app
 0.0.0.0 klupt.io
@@ -573,6 +591,8 @@
 0.0.0.0 www.momentsave.app
 0.0.0.0 muteview.com
 0.0.0.0 www.muteview.com
+0.0.0.0 mysocialfollowing.com
+0.0.0.0 www.mysocialfollowing.com
 0.0.0.0 mysocialsaver.com
 0.0.0.0 www.mysocialsaver.com
 0.0.0.0 mystalk.com
@@ -675,6 +695,8 @@
 0.0.0.0 www.publer.com
 0.0.0.0 publer.io
 0.0.0.0 www.publer.io
+0.0.0.0 puresnap.app
+0.0.0.0 www.puresnap.app
 0.0.0.0 pv-story.com
 0.0.0.0 www.pv-story.com
 0.0.0.0 pvgram.com
@@ -829,6 +851,8 @@
 0.0.0.0 www.snapinstadl.com
 0.0.0.0 snapinsto.org
 0.0.0.0 www.snapinsto.org
+0.0.0.0 snaploadr.com
+0.0.0.0 www.snaploadr.com
 0.0.0.0 snapreels.net
 0.0.0.0 www.snapreels.net
 0.0.0.0 snaptok.org
@@ -1217,6 +1241,8 @@
 0.0.0.0 www.freetools.im
 0.0.0.0 fromtik.net
 0.0.0.0 www.fromtik.net
+0.0.0.0 getafollower.com
+0.0.0.0 www.getafollower.com
 0.0.0.0 gettikvideo.com
 0.0.0.0 www.gettikvideo.com
 0.0.0.0 glimtok.com
@@ -1256,6 +1282,10 @@
 0.0.0.0 www.mavekite.com
 0.0.0.0 media.io
 0.0.0.0 www.media.io
+0.0.0.0 mediadropapp.com
+0.0.0.0 www.mediadropapp.com
+0.0.0.0 mediamister.com
+0.0.0.0 www.mediamister.com
 0.0.0.0 memories.ai
 0.0.0.0 www.memories.ai
 0.0.0.0 minsocial.com
@@ -1472,6 +1502,10 @@
 0.0.0.0 www.ssstikviewer.com
 0.0.0.0 ssstoks.com
 0.0.0.0 www.ssstoks.com
+0.0.0.0 sstiktokio.site
+0.0.0.0 www.sstiktokio.site
+0.0.0.0 ssvtiktok.com
+0.0.0.0 www.ssvtiktok.com
 0.0.0.0 stiktokio.com
 0.0.0.0 www.stiktokio.com
 0.0.0.0 stikvid.com
@@ -1562,6 +1596,8 @@
 0.0.0.0 www.tikpink.com
 0.0.0.0 tikporter.com
 0.0.0.0 www.tikporter.com
+0.0.0.0 tikra.site
+0.0.0.0 www.tikra.site
 0.0.0.0 tikrapid.com
 0.0.0.0 www.tikrapid.com
 0.0.0.0 tiksav.app
@@ -1572,6 +1608,8 @@
 0.0.0.0 www.tiksave.io
 0.0.0.0 tiksnap.es
 0.0.0.0 www.tiksnap.es
+0.0.0.0 tiksss.net
+0.0.0.0 www.tiksss.net
 0.0.0.0 tikstories.com
 0.0.0.0 www.tikstories.com
 0.0.0.0 tikstoriesviewer.com
@@ -1636,6 +1674,8 @@
 0.0.0.0 www.tikvib.com
 0.0.0.0 tikvid.io
 0.0.0.0 www.tikvid.io
+0.0.0.0 tikviddown.com
+0.0.0.0 www.tikviddown.com
 0.0.0.0 tikvideo.app
 0.0.0.0 www.tikvideo.app
 0.0.0.0 tikvidly.com

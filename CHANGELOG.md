@@ -2,6 +2,27 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-22
+
+### From the Google Doc
+
+Added 16 domains from the user's Google Doc "viewer-blocklist" (the Dec 22 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including instasaved.net, watchinsta.com, ssstik.it and autopublix.com). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (10): bigbangram.com, folwrs.com, ifollowtracker.com, insta-save.net, instadl.org, instagrab.app, instalkr.com, keesy.com, mysocialfollowing.com, puresnap.app.
+- TikTok (6): getafollower.com, mediamister.com, sstiktokio.site, ssvtiktok.com, tikra.site, tikviddown.com.
+
+### From web searches
+
+Added 4 domains found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (tokblaze.com, wipetok.com, plixi.com, socialatoz.com, metrik.social, profileviewonline.net, igprivateview.com, elivestory.com and others) were not added; dev-tiktok.einzzcookie.org could not be opened (login wall) and was not added.
+
+Instagram:
+- fb0t.com: "snapinsta fastdl saveclip new domain instagram downloader" search; opened, FaceBot's own free Instagram downloader for reels, stories, highlights and posts.
+- snaploadr.com: same search; opened, paste-a-link Instagram and TikTok video, image and audio downloader.
+
+TikTok:
+- mediadropapp.com: "tiktok video downloader" search; opened, browser-based TikTok video downloader (also Instagram reels).
+- tiksss.net: "snaptik ssstik new domain 2026 tiktok downloader" search; opened, Ssstik-style TikTok video downloader without watermark.
+
 ## 2026-12-21
 
 ### From the Google Doc
