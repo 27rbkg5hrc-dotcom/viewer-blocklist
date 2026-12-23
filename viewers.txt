@@ -243,6 +243,8 @@
 0.0.0.0 www.gramfetch.com
 0.0.0.0 gramfetchr.com
 0.0.0.0 www.gramfetchr.com
+0.0.0.0 gramhilo.com
+0.0.0.0 www.gramhilo.com
 0.0.0.0 gramhir.com
 0.0.0.0 www.gramhir.com
 0.0.0.0 gramhir.pro
@@ -275,6 +277,8 @@
 0.0.0.0 www.icandl.com
 0.0.0.0 ifollowtracker.com
 0.0.0.0 www.ifollowtracker.com
+0.0.0.0 ig-exporter.com
+0.0.0.0 www.ig-exporter.com
 0.0.0.0 ig.media
 0.0.0.0 www.ig.media
 0.0.0.0 iganon.com
@@ -291,6 +295,8 @@
 0.0.0.0 www.iganony.net
 0.0.0.0 igcomment.com
 0.0.0.0 www.igcomment.com
+0.0.0.0 igdatahub.com
+0.0.0.0 www.igdatahub.com
 0.0.0.0 igdetective.com
 0.0.0.0 www.igdetective.com
 0.0.0.0 igdl.app
@@ -431,6 +437,8 @@
 0.0.0.0 www.instagram.gwaa.net
 0.0.0.0 instagramsave.com
 0.0.0.0 www.instagramsave.com
+0.0.0.0 instaincognito.com
+0.0.0.0 www.instaincognito.com
 0.0.0.0 instalkr.com
 0.0.0.0 www.instalkr.com
 0.0.0.0 instalooker.org
@@ -589,6 +597,8 @@
 0.0.0.0 www.mollygram.one
 0.0.0.0 momentsave.app
 0.0.0.0 www.momentsave.app
+0.0.0.0 monid.ai
+0.0.0.0 www.monid.ai
 0.0.0.0 muteview.com
 0.0.0.0 www.muteview.com
 0.0.0.0 mysocialfollowing.com
@@ -803,6 +813,8 @@
 0.0.0.0 www.scrapier.io
 0.0.0.0 screenapp.io
 0.0.0.0 www.screenapp.io
+0.0.0.0 sfrom.net
+0.0.0.0 www.sfrom.net
 0.0.0.0 shadowly.app
 0.0.0.0 www.shadowly.app
 0.0.0.0 sipsip.ai
@@ -855,6 +867,8 @@
 0.0.0.0 www.snaploadr.com
 0.0.0.0 snapreels.net
 0.0.0.0 www.snapreels.net
+0.0.0.0 snaptikig.org
+0.0.0.0 www.snaptikig.org
 0.0.0.0 snaptok.org
 0.0.0.0 www.snaptok.org
 0.0.0.0 snapwc.com
@@ -949,6 +963,8 @@
 0.0.0.0 www.storiesig.website
 0.0.0.0 storiesinsta.com
 0.0.0.0 www.storiesinsta.com
+0.0.0.0 storiesmask.com
+0.0.0.0 www.storiesmask.com
 0.0.0.0 storiins.com
 0.0.0.0 www.storiins.com
 0.0.0.0 storistalker.com
@@ -1095,6 +1111,8 @@
 0.0.0.0 www.viralyft.com
 0.0.0.0 virev.ai
 0.0.0.0 www.virev.ai
+0.0.0.0 vxinstagram.com
+0.0.0.0 www.vxinstagram.com
 0.0.0.0 watchinsta.com
 0.0.0.0 www.watchinsta.com
 0.0.0.0 wave.video
@@ -1149,6 +1167,8 @@
 0.0.0.0 www.anonytok.com
 0.0.0.0 anyviddl.com
 0.0.0.0 www.anyviddl.com
+0.0.0.0 bestvid.online
+0.0.0.0 www.bestvid.online
 0.0.0.0 betterutils.com
 0.0.0.0 www.betterutils.com
 0.0.0.0 bitchipdigital.com
@@ -1263,6 +1283,8 @@
 0.0.0.0 www.keepvid.com
 0.0.0.0 klipgrab.com
 0.0.0.0 www.klipgrab.com
+0.0.0.0 kobirima.com
+0.0.0.0 www.kobirima.com
 0.0.0.0 kolsprite.com
 0.0.0.0 www.kolsprite.com
 0.0.0.0 laoou.app
@@ -1294,6 +1316,8 @@
 0.0.0.0 www.museedelamode.ca
 0.0.0.0 musicaldown.com
 0.0.0.0 www.musicaldown.com
+0.0.0.0 musicaldown.se
+0.0.0.0 www.musicaldown.se
 0.0.0.0 musicallydown.me
 0.0.0.0 www.musicallydown.me
 0.0.0.0 navid.me
@@ -1356,6 +1380,10 @@
 0.0.0.0 www.savefrom.net
 0.0.0.0 savenomark.com
 0.0.0.0 www.savenomark.com
+0.0.0.0 savethat.video
+0.0.0.0 www.savethat.video
+0.0.0.0 savetik.app
+0.0.0.0 www.savetik.app
 0.0.0.0 savetik.co
 0.0.0.0 www.savetik.co
 0.0.0.0 savetik.net
@@ -1524,6 +1552,8 @@
 0.0.0.0 www.tapdownload.com
 0.0.0.0 techifio.com
 0.0.0.0 www.techifio.com
+0.0.0.0 tfxktok.com
+0.0.0.0 www.tfxktok.com
 0.0.0.0 theurlebird.com
 0.0.0.0 www.theurlebird.com
 0.0.0.0 tictoz.com
@@ -1664,8 +1694,12 @@
 0.0.0.0 www.tiktoklooker.com
 0.0.0.0 tiktokphotodownloader.com
 0.0.0.0 www.tiktokphotodownloader.com
+0.0.0.0 tiktoksavers.com
+0.0.0.0 www.tiktoksavers.com
 0.0.0.0 tiktokstalker.com
 0.0.0.0 www.tiktokstalker.com
+0.0.0.0 tiktokstoryviewer.com
+0.0.0.0 www.tiktokstoryviewer.com
 0.0.0.0 tiktokview.online
 0.0.0.0 www.tiktokview.online
 0.0.0.0 tikup.me
@@ -1708,6 +1742,8 @@
 0.0.0.0 www.tk2dl.com
 0.0.0.0 tmate.cc
 0.0.0.0 www.tmate.cc
+0.0.0.0 tnktok.com
+0.0.0.0 www.tnktok.com
 0.0.0.0 tokbackup.com
 0.0.0.0 www.tokbackup.com
 0.0.0.0 tokchart.com
@@ -1722,6 +1758,8 @@
 0.0.0.0 www.tokghost.com
 0.0.0.0 tokgoon.com
 0.0.0.0 www.tokgoon.com
+0.0.0.0 toklurk.com
+0.0.0.0 www.toklurk.com
 0.0.0.0 tokplex.com
 0.0.0.0 www.tokplex.com
 0.0.0.0 tokportal.com

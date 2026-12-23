@@ -2,6 +2,28 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-23
+
+### From the Google Doc
+
+Added 14 domains from the user's Google Doc "viewer-blocklist" (the Dec 23 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including savevid.net and vervox.app). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (6): ig-exporter.com, igdatahub.com, monid.ai, sfrom.net, storiesmask.com, vxinstagram.com.
+- TikTok (8): bestvid.online, kobirima.com, musicaldown.se, savetik.app, tfxktok.com, tiktoksavers.com, tiktokstoryviewer.com, tnktok.com.
+
+### From web searches
+
+Added 5 domains found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (metrik.social, profileviewonline.net, technerdiness.com, plixi.com, tokblaze.com, wipetok.com, elivestory.com, aigrow.me) were not added.
+
+Instagram:
+- gramhilo.com: "instagram highlights viewer" search; opened, browse public Instagram highlights and their media, with download controls.
+- instaincognito.com: "anonymous instagram story viewer" search; opened, anonymous viewer and downloader for Instagram stories, highlights, posts and reels.
+- snaptikig.org: "snaptik ssstik snapinsta new domain mirror 2026" search; opened, Instagram downloader for reels, videos, photos and IGTV.
+
+TikTok:
+- savethat.video: "snaptik ssstik snapinsta new domain mirror 2026" search (its SnapTik alternative page); opened, video downloader for TikTok and Instagram links.
+- toklurk.com: "anonymous tiktok viewer" and "tiktok viewer no account" searches; opened, view TikTok profiles, videos, reposts and stories without signing in.
+
 ## 2026-12-22
 
 ### From the Google Doc
