@@ -2,6 +2,25 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-24
+
+### From the Google Doc
+
+Added 9 domains from the user's Google Doc "viewer-blocklist" (the newest section, which lists the same downloaders under both headings; everything else in the doc was already on the list, including allinonedownloader.com and notube.net). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (7): attherate.ai, cnvmp3.com, downr.org, greenvideo.cc, igsave.online, ins.ninja, loveconverts.com.
+- TikTok (2): ssstiktokdown.com, tigrab.com.
+
+### From web searches
+
+Added 2 domains found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (metrik.social, profileviewonline.net, technerdiness.com, tikboostly.com) were not added; trndinn.com and getlate.dev could not be opened to confirm and were not added.
+
+Instagram:
+- stackinfluence.com: "trndinn reel downloader" search; opened its /free-tools/instagram-reels-downloader page, an Instagram Reels downloader tool page.
+
+TikTok:
+- watchwithoutapp.com: "tiktok viewer no account" search; opened, TikTok video viewer, profile viewer and video/story downloaders without the app or an account.
+
 ## 2026-12-23
 
 ### From the Google Doc
