@@ -2,6 +2,22 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-25
+
+### From the Google Doc
+
+Added 14 domains from the user's Google Doc "viewer-blocklist" (the Dec 25 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including publer.com). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (13): anonigview.com, content.win, downallvideos.com, feedsaver.app, freeinstagramvideodownloader.com, genspark.ai, getmyvideo.net, likes.io, plixi.com, postsiva.com, saveanything.app, smmpro.pk, snapinsta.lc.
+- TikTok (1): savedouyin.org.
+
+### From web searches
+
+Added 1 domain found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (metrik.social, profileviewonline.net, technerdiness.com, aiconnecto.com, advertiserreview.com, guru99.com, vanceai.com, saasondeal.com, mostlyblogging.com, elivestory.com, tokblaze.com, wipetok.com, socialatoz.com, votted.net) were not added; dev-tiktok.einzzcookie.org, picuki.net and igdig.com could not be opened to confirm and were not added.
+
+Instagram:
+- picuki.website: "picuki new site instagram viewer" search; opened, Instagram viewer with a username search for stories, highlights, posts and reels, with MP4/JPG download.
+
 ## 2026-12-24
 
 ### From the Google Doc
