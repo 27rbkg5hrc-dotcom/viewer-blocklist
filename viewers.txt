@@ -135,6 +135,8 @@
 0.0.0.0 www.dolphinviewer.net
 0.0.0.0 dotsave.app
 0.0.0.0 www.dotsave.app
+0.0.0.0 down4media.online
+0.0.0.0 www.down4media.online
 0.0.0.0 downallvideos.com
 0.0.0.0 www.downallvideos.com
 0.0.0.0 downburg.com
@@ -341,8 +343,12 @@
 0.0.0.0 www.igram.site
 0.0.0.0 igram.world
 0.0.0.0 www.igram.world
+0.0.0.0 igramworlds.com
+0.0.0.0 www.igramworlds.com
 0.0.0.0 igrecent.com
 0.0.0.0 www.igrecent.com
+0.0.0.0 igreelssave.com
+0.0.0.0 www.igreelssave.com
 0.0.0.0 igsave.online
 0.0.0.0 www.igsave.online
 0.0.0.0 igspy.click
@@ -443,6 +449,8 @@
 0.0.0.0 www.instadownload.net
 0.0.0.0 instadownloader.org
 0.0.0.0 www.instadownloader.org
+0.0.0.0 instadownloder.online
+0.0.0.0 www.instadownloder.online
 0.0.0.0 instadownr.com
 0.0.0.0 www.instadownr.com
 0.0.0.0 instadp.com
@@ -589,6 +597,8 @@
 0.0.0.0 www.kipzo.app
 0.0.0.0 klupt.io
 0.0.0.0 www.klupt.io
+0.0.0.0 ktube.in
+0.0.0.0 www.ktube.in
 0.0.0.0 lastfollower.com
 0.0.0.0 www.lastfollower.com
 0.0.0.0 likes.io
@@ -743,6 +753,8 @@
 0.0.0.0 www.publer.io
 0.0.0.0 puresnap.app
 0.0.0.0 www.puresnap.app
+0.0.0.0 purposelabs.in
+0.0.0.0 www.purposelabs.in
 0.0.0.0 pv-story.com
 0.0.0.0 www.pv-story.com
 0.0.0.0 pvgram.com
@@ -917,6 +929,8 @@
 0.0.0.0 www.snapwc.com
 0.0.0.0 snoopreport.com
 0.0.0.0 www.snoopreport.com
+0.0.0.0 socialapi.tr
+0.0.0.0 www.socialapi.tr
 0.0.0.0 socialapis.io
 0.0.0.0 www.socialapis.io
 0.0.0.0 socialchamp.com
@@ -929,6 +943,8 @@
 0.0.0.0 www.socialdownloader.space
 0.0.0.0 socialfollower.co.uk
 0.0.0.0 www.socialfollower.co.uk
+0.0.0.0 socialkings.online
+0.0.0.0 www.socialkings.online
 0.0.0.0 sociallens.dev
 0.0.0.0 www.sociallens.dev
 0.0.0.0 socialmediadownloader.app
@@ -945,8 +961,12 @@
 0.0.0.0 www.speakapp.com
 0.0.0.0 spiderfoot.tools
 0.0.0.0 www.spiderfoot.tools
+0.0.0.0 spira.ai
+0.0.0.0 www.spira.ai
 0.0.0.0 spyfollr.com
 0.0.0.0 www.spyfollr.com
+0.0.0.0 sssgram.com
+0.0.0.0 www.sssgram.com
 0.0.0.0 sssinstagram.com
 0.0.0.0 www.sssinstagram.com
 0.0.0.0 ssstoryviewer.com
@@ -1077,6 +1097,8 @@
 0.0.0.0 www.tools.trendsee.io
 0.0.0.0 toolsfactory.app
 0.0.0.0 www.toolsfactory.app
+0.0.0.0 toolsmart.ai
+0.0.0.0 www.toolsmart.ai
 0.0.0.0 toolsti.com
 0.0.0.0 www.toolsti.com
 0.0.0.0 toolzin.com
@@ -1101,6 +1123,8 @@
 0.0.0.0 www.umobix.com
 0.0.0.0 unfollowcheck.com
 0.0.0.0 www.unfollowcheck.com
+0.0.0.0 unfollowerstracker.pro
+0.0.0.0 www.unfollowerstracker.pro
 0.0.0.0 unfollowertrack.com
 0.0.0.0 www.unfollowertrack.com
 0.0.0.0 upgrow.com
@@ -1117,6 +1141,8 @@
 0.0.0.0 www.videoflows.dev
 0.0.0.0 videosaver.app
 0.0.0.0 www.videosaver.app
+0.0.0.0 videosaver.in
+0.0.0.0 www.videosaver.in
 0.0.0.0 videosaver.vercel.app
 0.0.0.0 www.videosaver.vercel.app
 0.0.0.0 videosdownloader.net
@@ -1211,6 +1237,8 @@
 0.0.0.0 www.anonytok.com
 0.0.0.0 anyviddl.com
 0.0.0.0 www.anyviddl.com
+0.0.0.0 appdl.pro
+0.0.0.0 www.appdl.pro
 0.0.0.0 bestvid.online
 0.0.0.0 www.bestvid.online
 0.0.0.0 betterutils.com
@@ -1508,6 +1536,8 @@
 0.0.0.0 www.snaptik.tw
 0.0.0.0 snaptik.vn
 0.0.0.0 www.snaptik.vn
+0.0.0.0 snaptikhd.org
+0.0.0.0 www.snaptikhd.org
 0.0.0.0 snaptikk.pro
 0.0.0.0 www.snaptikk.pro
 0.0.0.0 snaptikt.com
@@ -1550,6 +1580,8 @@
 0.0.0.0 www.ssstik.link
 0.0.0.0 ssstik.net
 0.0.0.0 www.ssstik.net
+0.0.0.0 ssstik.online
+0.0.0.0 www.ssstik.online
 0.0.0.0 ssstikok.store
 0.0.0.0 www.ssstikok.store
 0.0.0.0 ssstiksnap.net
@@ -1670,6 +1702,8 @@
 0.0.0.0 www.tikmate.cc
 0.0.0.0 tikmate.online
 0.0.0.0 www.tikmate.online
+0.0.0.0 tiknova.digital
+0.0.0.0 www.tiknova.digital
 0.0.0.0 tikoff.net
 0.0.0.0 www.tikoff.net
 0.0.0.0 tikpink.com

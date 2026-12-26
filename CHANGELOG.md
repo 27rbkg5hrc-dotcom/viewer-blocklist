@@ -2,6 +2,22 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-26
+
+### From the Google Doc
+
+Added 16 domains from the user's Google Doc "viewer-blocklist" (the Dec 26 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including instdown.net). No doc domains were skipped for the never-block list. Domains listed under both headings are filed under Instagram.
+
+- Instagram (13): down4media.online, igramworlds.com, igreelssave.com, instadownloder.online, ktube.in, purposelabs.in, socialapi.tr, socialkings.online, spira.ai, sssgram.com, toolsmart.ai, unfollowerstracker.pro, videosaver.in.
+- TikTok (3): appdl.pro, ssstik.online, tiknova.digital.
+
+### From web searches
+
+Added 1 domain found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (thehypemagazine.com, metrik.social, profileviewonline.net, technerdiness.com, adguard-vpn.com, techcult.com, lasermagazine.co.uk, rigorousthemes.com, linkpricepro.com, alternativeto.net, geekextreme.com, techgyd.com, geekymint.com, pitchwall.co, selectedfirms.co, gmru.co.uk, videoproc.com, prpublishing.pro, instantdm.com) were not added; snaptik.center (redirects to snaptik.agency) and storiesig.app could not be opened to confirm and were not added.
+
+TikTok:
+- snaptikhd.org: "snaptik new domain tiktok downloader" search; opened, SnapTik TikTok video downloader with MP4, MP3 and photo download.
+
 ## 2026-12-25
 
 ### From the Google Doc
