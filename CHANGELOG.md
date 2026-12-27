@@ -2,6 +2,29 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-27
+
+### From the Google Doc
+
+Added 10 domains from the user's Google Doc "viewer-blocklist" (the Dec 27 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including downly.aviralyadav.dev). No doc domains were skipped for the never-block list. Domains listed under both headings (123tools.to, unsaved.click) are filed under Instagram.
+
+- Instagram (7): 123tools.to, anonstoryviewer.app, flufi.me, hdclipdownloader.com, savemyvid.click, snapinsta.club, unsaved.click.
+- TikTok (3): tikdown.to, tikmint.com, vidsaver.xyz.
+
+### From web searches
+
+Added 6 domains found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (metrik.social, profileviewonline.net, guru99.com, advertiserreview.com, aiconnecto.com, techcult.com, rigorousthemes.com, coruzant.com, saasondeal.com, lasermagazine.co.uk, linkpricepro.com, mostlyblogging.com, alternativeto.net, cogipas.com, elivestory.com, geekextreme.com, techgyd.com, geekymint.com, filmora.wondershare.com, wipetok.com, gmru.co.uk, fliflik.com, videoproc.com, anyrec.io, leawo.org, techbullion.com, digibharata.com, techresourcia.com, teckhustlers.com, socialatoz.com, betterlaunch.co, tonicoftech.com, nowfound.app, comfortskillz.com, thebestfashion.co, genznews.co.uk, techmother.com, firetvsticks.co) were not added; ssstick.org, sstik.top and dev-tiktok.einzzcookie.org could not be opened to confirm and were not added.
+
+Instagram:
+- insnoop.me: "dumpor new site anonymous instagram viewer" search; opened, Instagram profile, story and highlight viewer with downloads.
+- snapinsta.co: "snapinsta new domain instagram downloader" search; opened, downloader for Instagram videos, Reels, Stories, photos and IGTV.
+- snapinsta.pl: "snapinsta new domain instagram downloader" search; opened, downloader for Instagram videos, photos, Reels and Stories.
+- snapinta.app: "snapinsta new domain instagram downloader" search; opened, Instagram downloader for videos, Reels, Stories and Highlights, plus a Story Viewer.
+
+TikTok:
+- ssstik.vn: "ssstik new site tiktok downloader 2026" search; opened, TikTok downloader for videos without watermark, MP3, photos and Stories.
+- ttstoryviewer.io: "ssstik new site tiktok downloader 2026" search; opened, anonymous TikTok story viewer with video download.
+
 ## 2026-12-26
 
 ### From the Google Doc

@@ -3,6 +3,8 @@
 # Updated automatically by a daily scheduled task. See CHANGELOG.md for what changed and why.
 
 # --- Instagram viewers ---
+0.0.0.0 123tools.to
+0.0.0.0 www.123tools.to
 0.0.0.0 4ins.top
 0.0.0.0 www.4ins.top
 0.0.0.0 4kdownload.com
@@ -37,6 +39,8 @@
 0.0.0.0 www.anonstories.com
 0.0.0.0 anonstories.org
 0.0.0.0 www.anonstories.org
+0.0.0.0 anonstoryviewer.app
+0.0.0.0 www.anonstoryviewer.app
 0.0.0.0 anonygram.com
 0.0.0.0 www.anonygram.com
 0.0.0.0 anonyig.com
@@ -217,6 +221,8 @@
 0.0.0.0 www.feedsaver.app
 0.0.0.0 fetchlify.com
 0.0.0.0 www.fetchlify.com
+0.0.0.0 flufi.me
+0.0.0.0 www.flufi.me
 0.0.0.0 fluxgrowth.io
 0.0.0.0 www.fluxgrowth.io
 0.0.0.0 fluxnote.io
@@ -287,6 +293,8 @@
 0.0.0.0 www.gwaa.net
 0.0.0.0 handlehaul.com
 0.0.0.0 www.handlehaul.com
+0.0.0.0 hdclipdownloader.com
+0.0.0.0 www.hdclipdownloader.com
 0.0.0.0 hhhins.com
 0.0.0.0 www.hhhins.com
 0.0.0.0 hideviewer.com
@@ -413,6 +421,8 @@
 0.0.0.0 www.insmask.com
 0.0.0.0 insnoop.com
 0.0.0.0 www.insnoop.com
+0.0.0.0 insnoop.me
+0.0.0.0 www.insnoop.me
 0.0.0.0 inssist.com
 0.0.0.0 www.inssist.com
 0.0.0.0 insta-downloader.xyz
@@ -837,6 +847,8 @@
 0.0.0.0 www.saveinsta.com
 0.0.0.0 saveinstant.app
 0.0.0.0 www.saveinstant.app
+0.0.0.0 savemyvid.click
+0.0.0.0 www.savemyvid.click
 0.0.0.0 savenext.app
 0.0.0.0 www.savenext.app
 0.0.0.0 savenova.site
@@ -901,12 +913,18 @@
 0.0.0.0 www.snapinsta.ai
 0.0.0.0 snapinsta.app
 0.0.0.0 www.snapinsta.app
+0.0.0.0 snapinsta.club
+0.0.0.0 www.snapinsta.club
+0.0.0.0 snapinsta.co
+0.0.0.0 www.snapinsta.co
 0.0.0.0 snapinsta.guru
 0.0.0.0 www.snapinsta.guru
 0.0.0.0 snapinsta.im
 0.0.0.0 www.snapinsta.im
 0.0.0.0 snapinsta.lc
 0.0.0.0 www.snapinsta.lc
+0.0.0.0 snapinsta.pl
+0.0.0.0 www.snapinsta.pl
 0.0.0.0 snapinsta.pro
 0.0.0.0 www.snapinsta.pro
 0.0.0.0 snapinsta.to
@@ -917,6 +935,8 @@
 0.0.0.0 www.snapinstadl.com
 0.0.0.0 snapinsto.org
 0.0.0.0 www.snapinsto.org
+0.0.0.0 snapinta.app
+0.0.0.0 www.snapinta.app
 0.0.0.0 snaploadr.com
 0.0.0.0 www.snaploadr.com
 0.0.0.0 snapreels.net
@@ -1127,6 +1147,8 @@
 0.0.0.0 www.unfollowerstracker.pro
 0.0.0.0 unfollowertrack.com
 0.0.0.0 www.unfollowertrack.com
+0.0.0.0 unsaved.click
+0.0.0.0 www.unsaved.click
 0.0.0.0 upgrow.com
 0.0.0.0 www.upgrow.com
 0.0.0.0 vcows.net
@@ -1582,6 +1604,8 @@
 0.0.0.0 www.ssstik.net
 0.0.0.0 ssstik.online
 0.0.0.0 www.ssstik.online
+0.0.0.0 ssstik.vn
+0.0.0.0 www.ssstik.vn
 0.0.0.0 ssstikok.store
 0.0.0.0 www.ssstikok.store
 0.0.0.0 ssstiksnap.net
@@ -1656,6 +1680,8 @@
 0.0.0.0 www.tikdown.com
 0.0.0.0 tikdown.net
 0.0.0.0 www.tikdown.net
+0.0.0.0 tikdown.to
+0.0.0.0 www.tikdown.to
 0.0.0.0 tikdownload.app
 0.0.0.0 www.tikdownload.app
 0.0.0.0 tikdownloader.dev
@@ -1702,6 +1728,8 @@
 0.0.0.0 www.tikmate.cc
 0.0.0.0 tikmate.online
 0.0.0.0 www.tikmate.online
+0.0.0.0 tikmint.com
+0.0.0.0 www.tikmint.com
 0.0.0.0 tiknova.digital
 0.0.0.0 www.tiknova.digital
 0.0.0.0 tikoff.net
@@ -1901,6 +1929,8 @@
 0.0.0.0 www.ttsaves.com
 0.0.0.0 ttsnap.xyz
 0.0.0.0 www.ttsnap.xyz
+0.0.0.0 ttstoryviewer.io
+0.0.0.0 www.ttstoryviewer.io
 0.0.0.0 ttvideodownload.net
 0.0.0.0 www.ttvideodownload.net
 0.0.0.0 ttviewer.app
@@ -1932,6 +1962,8 @@
 0.0.0.0 www.videotik.download
 0.0.0.0 vidnice.com
 0.0.0.0 www.vidnice.com
+0.0.0.0 vidsaver.xyz
+0.0.0.0 www.vidsaver.xyz
 0.0.0.0 viewanonymous.com
 0.0.0.0 www.viewanonymous.com
 0.0.0.0 viewoo.co
