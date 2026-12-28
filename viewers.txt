@@ -41,6 +41,8 @@
 0.0.0.0 www.anonstories.org
 0.0.0.0 anonstoryviewer.app
 0.0.0.0 www.anonstoryviewer.app
+0.0.0.0 anonstoryviewer.space
+0.0.0.0 www.anonstoryviewer.space
 0.0.0.0 anonygram.com
 0.0.0.0 www.anonygram.com
 0.0.0.0 anonyig.com
@@ -95,6 +97,8 @@
 0.0.0.0 www.bridgly.app
 0.0.0.0 budgetpixel.com
 0.0.0.0 www.budgetpixel.com
+0.0.0.0 bulkvideodownloader.app
+0.0.0.0 www.bulkvideodownloader.app
 0.0.0.0 buzzoid.com
 0.0.0.0 www.buzzoid.com
 0.0.0.0 byviewer.com
@@ -111,6 +115,8 @@
 0.0.0.0 www.clipdown.cloud
 0.0.0.0 clipkoala.com
 0.0.0.0 www.clipkoala.com
+0.0.0.0 cliplatch.com
+0.0.0.0 www.cliplatch.com
 0.0.0.0 clipssaver.com
 0.0.0.0 www.clipssaver.com
 0.0.0.0 cnvmp3.com
@@ -127,6 +133,8 @@
 0.0.0.0 www.creatorcreator.app
 0.0.0.0 creatorflow.so
 0.0.0.0 www.creatorflow.so
+0.0.0.0 datatool.vip
+0.0.0.0 www.datatool.vip
 0.0.0.0 dfviewer.com
 0.0.0.0 www.dfviewer.com
 0.0.0.0 doctransgpt.com
@@ -299,6 +307,8 @@
 0.0.0.0 www.hhhins.com
 0.0.0.0 hideviewer.com
 0.0.0.0 www.hideviewer.com
+0.0.0.0 highlighttin.com
+0.0.0.0 www.highlighttin.com
 0.0.0.0 hitpaw.com
 0.0.0.0 www.hitpaw.com
 0.0.0.0 hlms.app
@@ -359,10 +369,14 @@
 0.0.0.0 www.igreelssave.com
 0.0.0.0 igsave.online
 0.0.0.0 www.igsave.online
+0.0.0.0 igsnapinsta.com
+0.0.0.0 www.igsnapinsta.com
 0.0.0.0 igspy.click
 0.0.0.0 www.igspy.click
 0.0.0.0 igstalker.com
 0.0.0.0 www.igstalker.com
+0.0.0.0 igstoryview.live
+0.0.0.0 www.igstoryview.live
 0.0.0.0 igstoryviewer.io
 0.0.0.0 www.igstoryviewer.io
 0.0.0.0 igstoryviewer.to
@@ -819,6 +833,8 @@
 0.0.0.0 www.save-o-gram.com
 0.0.0.0 saveanything.app
 0.0.0.0 www.saveanything.app
+0.0.0.0 savebylink.com
+0.0.0.0 www.savebylink.com
 0.0.0.0 saveclip.app
 0.0.0.0 www.saveclip.app
 0.0.0.0 saveclipx.com
@@ -879,6 +895,8 @@
 0.0.0.0 www.sfrom.net
 0.0.0.0 shadowly.app
 0.0.0.0 www.shadowly.app
+0.0.0.0 shortkit.net
+0.0.0.0 www.shortkit.net
 0.0.0.0 sipsip.ai
 0.0.0.0 www.sipsip.ai
 0.0.0.0 skweezer.net
@@ -917,6 +935,10 @@
 0.0.0.0 www.snapinsta.club
 0.0.0.0 snapinsta.co
 0.0.0.0 www.snapinsta.co
+0.0.0.0 snapinsta.co.uk
+0.0.0.0 www.snapinsta.co.uk
+0.0.0.0 snapinsta.dev
+0.0.0.0 www.snapinsta.dev
 0.0.0.0 snapinsta.guru
 0.0.0.0 www.snapinsta.guru
 0.0.0.0 snapinsta.im
@@ -927,8 +949,12 @@
 0.0.0.0 www.snapinsta.pl
 0.0.0.0 snapinsta.pro
 0.0.0.0 www.snapinsta.pro
+0.0.0.0 snapinsta.solutions
+0.0.0.0 www.snapinsta.solutions
 0.0.0.0 snapinsta.to
 0.0.0.0 www.snapinsta.to
+0.0.0.0 snapinsta.vin
+0.0.0.0 www.snapinsta.vin
 0.0.0.0 snapinsta.vn
 0.0.0.0 www.snapinsta.vn
 0.0.0.0 snapinstadl.com
@@ -1171,6 +1197,8 @@
 0.0.0.0 www.videosdownloader.net
 0.0.0.0 videossaver.com
 0.0.0.0 www.videossaver.com
+0.0.0.0 vididown.com
+0.0.0.0 www.vididown.com
 0.0.0.0 vidiget.com
 0.0.0.0 www.vidiget.com
 0.0.0.0 vidown.app
@@ -1528,6 +1556,8 @@
 0.0.0.0 www.snaptik.gd
 0.0.0.0 snaptik.gdn
 0.0.0.0 www.snaptik.gdn
+0.0.0.0 snaptik.io
+0.0.0.0 www.snaptik.io
 0.0.0.0 snaptik.kim
 0.0.0.0 www.snaptik.kim
 0.0.0.0 snaptik.life
@@ -1750,6 +1780,8 @@
 0.0.0.0 www.tiksave.io
 0.0.0.0 tiksnap.es
 0.0.0.0 www.tiksnap.es
+0.0.0.0 tiksneak.com
+0.0.0.0 www.tiksneak.com
 0.0.0.0 tiksss.net
 0.0.0.0 www.tiksss.net
 0.0.0.0 tikstories.com
@@ -1778,6 +1810,8 @@
 0.0.0.0 www.tiktok-downloader.pl
 0.0.0.0 tiktok-downloads.com
 0.0.0.0 www.tiktok-downloads.com
+0.0.0.0 tiktok-story-viewer.pages.dev
+0.0.0.0 www.tiktok-story-viewer.pages.dev
 0.0.0.0 tiktok-video-download.com
 0.0.0.0 www.tiktok-video-download.com
 0.0.0.0 tiktok-video-downloader.com
@@ -1812,6 +1846,8 @@
 0.0.0.0 www.tiktokstalker.com
 0.0.0.0 tiktokstoryviewer.com
 0.0.0.0 www.tiktokstoryviewer.com
+0.0.0.0 tiktokvideodownloader.live
+0.0.0.0 www.tiktokvideodownloader.live
 0.0.0.0 tiktokview.online
 0.0.0.0 www.tiktokview.online
 0.0.0.0 tikup.me
@@ -1899,6 +1935,8 @@
 0.0.0.0 www.toolz.dev
 0.0.0.0 topview.ai
 0.0.0.0 www.topview.ai
+0.0.0.0 triplem.vip
+0.0.0.0 www.triplem.vip
 0.0.0.0 trollishly.com
 0.0.0.0 www.trollishly.com
 0.0.0.0 tryadlicio.com

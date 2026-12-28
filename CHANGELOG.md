@@ -2,6 +2,27 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-28
+
+### From the Google Doc
+
+Added 15 domains from the user's Google Doc "viewer-blocklist" (the Dec 28 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including snapinsta.co, snapinsta.pl, snapinsta.vn and viewtiktok.com). No doc domains were skipped for the never-block list. Domains listed under both headings (bulkvideodownloader.app, savebylink.com, shortkit.net, vididown.com, datatool.vip) are filed under Instagram.
+
+- Instagram (13): anonstoryviewer.space, bulkvideodownloader.app, cliplatch.com, datatool.vip, igsnapinsta.com, igstoryview.live, savebylink.com, shortkit.net, snapinsta.co.uk, snapinsta.dev, snapinsta.solutions, snapinsta.vin, vididown.com.
+- TikTok (2): tiktokvideodownloader.live, triplem.vip.
+
+### From web searches
+
+Added 4 domains found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (tokblaze.com, aisofting.com, influencermarketinghub.com, editorialge.com, companionlink.com, peerlist.io) were not added, nor was the hosting platform netlify.app. tikstoryviewer.net and fastdl.ws could not be opened to confirm and were not added.
+
+Instagram:
+- highlighttin.com: "instagram highlights viewer" search; opened, Instagram highlights viewer with downloads.
+
+TikTok:
+- snaptik.io: "snaptik new domain 2026" search; the ipaddress.com site profile describes it as the SnapTik TikTok video downloader without watermark.
+- tiksneak.com: "anonymous tiktok viewer" search; opened, anonymous TikTok viewer showing the videos a public account liked.
+- tiktok-story-viewer.pages.dev: "tikstoryviewer.net TikTok story viewer" search; opened, shows previews and playback of public TikTok videos with download, plus a story check.
+
 ## 2026-12-27
 
 ### From the Google Doc
