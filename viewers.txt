@@ -13,6 +13,8 @@
 0.0.0.0 www.4kstogram.com
 0.0.0.0 9xbuddy.pro
 0.0.0.0 www.9xbuddy.pro
+0.0.0.0 a2z.tools
+0.0.0.0 www.a2z.tools
 0.0.0.0 accountviewer.org
 0.0.0.0 www.accountviewer.org
 0.0.0.0 adaptlypost.com
@@ -137,6 +139,8 @@
 0.0.0.0 www.datatool.vip
 0.0.0.0 dfviewer.com
 0.0.0.0 www.dfviewer.com
+0.0.0.0 digiinte.com
+0.0.0.0 www.digiinte.com
 0.0.0.0 doctransgpt.com
 0.0.0.0 www.doctransgpt.com
 0.0.0.0 dolphinradar.com
@@ -157,6 +161,8 @@
 0.0.0.0 www.downgram.co
 0.0.0.0 downloader.im
 0.0.0.0 www.downloader.im
+0.0.0.0 downloader.sankavollerei.web.id
+0.0.0.0 www.downloader.sankavollerei.web.id
 0.0.0.0 downloader.to
 0.0.0.0 www.downloader.to
 0.0.0.0 downloader4insta.com
@@ -177,6 +183,8 @@
 0.0.0.0 www.downr.org
 0.0.0.0 downreels.com
 0.0.0.0 www.downreels.com
+0.0.0.0 downswift.com
+0.0.0.0 www.downswift.com
 0.0.0.0 dpinsta.com
 0.0.0.0 www.dpinsta.com
 0.0.0.0 dpzoom.com
@@ -299,6 +307,8 @@
 0.0.0.0 www.greenvideo.cc
 0.0.0.0 gwaa.net
 0.0.0.0 www.gwaa.net
+0.0.0.0 hammadi.dev
+0.0.0.0 www.hammadi.dev
 0.0.0.0 handlehaul.com
 0.0.0.0 www.handlehaul.com
 0.0.0.0 hdclipdownloader.com
@@ -371,6 +381,8 @@
 0.0.0.0 www.igsave.online
 0.0.0.0 igsnapinsta.com
 0.0.0.0 www.igsnapinsta.com
+0.0.0.0 igsneak.com
+0.0.0.0 www.igsneak.com
 0.0.0.0 igspy.click
 0.0.0.0 www.igspy.click
 0.0.0.0 igstalker.com
@@ -493,6 +505,8 @@
 0.0.0.0 www.instagram-story-download.net
 0.0.0.0 instagram.gwaa.net
 0.0.0.0 www.instagram.gwaa.net
+0.0.0.0 instagramreelsdownload.org
+0.0.0.0 www.instagramreelsdownload.org
 0.0.0.0 instagramsave.com
 0.0.0.0 www.instagramsave.com
 0.0.0.0 instaincognito.com
@@ -589,6 +603,8 @@
 0.0.0.0 www.instaxyz-com.mutawakkil.com
 0.0.0.0 instaxyz.com
 0.0.0.0 www.instaxyz.com
+0.0.0.0 instazoomer.de
+0.0.0.0 www.instazoomer.de
 0.0.0.0 instdown.net
 0.0.0.0 www.instdown.net
 0.0.0.0 instory.uno
@@ -807,6 +823,8 @@
 0.0.0.0 www.reelcatch.app
 0.0.0.0 reeldownloader.app
 0.0.0.0 www.reeldownloader.app
+0.0.0.0 reelfetch.io
+0.0.0.0 www.reelfetch.io
 0.0.0.0 reeligram.com
 0.0.0.0 www.reeligram.com
 0.0.0.0 reelsave.app
@@ -987,6 +1005,8 @@
 0.0.0.0 www.socialdeck.ai
 0.0.0.0 socialdownloader.space
 0.0.0.0 www.socialdownloader.space
+0.0.0.0 socialecho.net
+0.0.0.0 www.socialecho.net
 0.0.0.0 socialfollower.co.uk
 0.0.0.0 www.socialfollower.co.uk
 0.0.0.0 socialkings.online
@@ -1159,6 +1179,8 @@
 0.0.0.0 www.tryinstaviewer.com
 0.0.0.0 trymypost.com
 0.0.0.0 www.trymypost.com
+0.0.0.0 tryrecut.com
+0.0.0.0 www.tryrecut.com
 0.0.0.0 ttget.com
 0.0.0.0 www.ttget.com
 0.0.0.0 turboaitools.com
@@ -1181,6 +1203,8 @@
 0.0.0.0 www.vcows.net
 0.0.0.0 verniera.com
 0.0.0.0 www.verniera.com
+0.0.0.0 vidbee.org
+0.0.0.0 www.vidbee.org
 0.0.0.0 viddown.net
 0.0.0.0 www.viddown.net
 0.0.0.0 videodropper.app
@@ -1351,6 +1375,10 @@
 0.0.0.0 www.downloaditik.com
 0.0.0.0 downloadvideotik.com
 0.0.0.0 www.downloadvideotik.com
+0.0.0.0 downmy.io
+0.0.0.0 www.downmy.io
+0.0.0.0 downtiktok.net
+0.0.0.0 www.downtiktok.net
 0.0.0.0 dumtok.com
 0.0.0.0 www.dumtok.com
 0.0.0.0 dwtiktok.com
@@ -1474,6 +1502,8 @@
 0.0.0.0 www.pockettok.com
 0.0.0.0 postowl.io
 0.0.0.0 www.postowl.io
+0.0.0.0 pptiktok.com
+0.0.0.0 www.pptiktok.com
 0.0.0.0 premierely.io
 0.0.0.0 www.premierely.io
 0.0.0.0 privatetiktok.com
@@ -1616,6 +1646,8 @@
 0.0.0.0 www.socialplug.io
 0.0.0.0 socialscrape.dev
 0.0.0.0 www.socialscrape.dev
+0.0.0.0 sociavault.com
+0.0.0.0 www.sociavault.com
 0.0.0.0 spybroski.com
 0.0.0.0 www.spybroski.com
 0.0.0.0 sssstik.com
@@ -1632,6 +1664,8 @@
 0.0.0.0 www.ssstik.link
 0.0.0.0 ssstik.net
 0.0.0.0 www.ssstik.net
+0.0.0.0 ssstik.onl
+0.0.0.0 www.ssstik.onl
 0.0.0.0 ssstik.online
 0.0.0.0 www.ssstik.online
 0.0.0.0 ssstik.vn
@@ -1686,6 +1720,8 @@
 0.0.0.0 www.tapdownload.com
 0.0.0.0 techifio.com
 0.0.0.0 www.techifio.com
+0.0.0.0 teradownloader.com
+0.0.0.0 www.teradownloader.com
 0.0.0.0 tfxktok.com
 0.0.0.0 www.tfxktok.com
 0.0.0.0 theurlebird.com
@@ -1706,6 +1742,8 @@
 0.0.0.0 www.tikbrowse.com
 0.0.0.0 tikconv.com
 0.0.0.0 www.tikconv.com
+0.0.0.0 tikdown.biz.id
+0.0.0.0 www.tikdown.biz.id
 0.0.0.0 tikdown.com
 0.0.0.0 www.tikdown.com
 0.0.0.0 tikdown.net
@@ -1716,6 +1754,8 @@
 0.0.0.0 www.tikdownload.app
 0.0.0.0 tikdownloader.dev
 0.0.0.0 www.tikdownloader.dev
+0.0.0.0 tikdownloader.eu
+0.0.0.0 www.tikdownloader.eu
 0.0.0.0 tikdownloader.io
 0.0.0.0 www.tikdownloader.io
 0.0.0.0 tikdownloader.net
@@ -1764,6 +1804,8 @@
 0.0.0.0 www.tiknova.digital
 0.0.0.0 tikoff.net
 0.0.0.0 www.tikoff.net
+0.0.0.0 tikosa.app
+0.0.0.0 www.tikosa.app
 0.0.0.0 tikpink.com
 0.0.0.0 www.tikpink.com
 0.0.0.0 tikporter.com
@@ -1880,6 +1922,8 @@
 0.0.0.0 www.tikvoya.com
 0.0.0.0 tikvue.app
 0.0.0.0 www.tikvue.app
+0.0.0.0 tikwell.com
+0.0.0.0 www.tikwell.com
 0.0.0.0 tikwiz.com
 0.0.0.0 www.tikwiz.com
 0.0.0.0 tikwm.com

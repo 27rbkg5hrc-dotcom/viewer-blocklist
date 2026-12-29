@@ -2,6 +2,28 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-29
+
+### From the Google Doc
+
+Added 17 domains from the user's Google Doc "viewer-blocklist" (the Dec 29 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings (tryrecut.com, a2z.tools, downloader.sankavollerei.web.id, socialecho.net, vidbee.org) are filed under Instagram.
+
+- Instagram (11): a2z.tools, digiinte.com, downloader.sankavollerei.web.id, downswift.com, hammadi.dev, igsneak.com, instazoomer.de, reelfetch.io, socialecho.net, tryrecut.com, vidbee.org.
+- TikTok (6): downmy.io, downtiktok.net, pptiktok.com, tikdown.biz.id, tikdownloader.eu, tikwell.com.
+
+### From web searches
+
+Added 5 domains found in today's searches. Nearly all first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (thehypemagazine.com, metrik.social, focusfuturemagazine.com, guru99.com, adguard-vpn.com, advertiserreview.com, teamrelated.com, openpr.com, startupeditor.com, businessmantalk.com, sekin.in, aigrow.me, ahhhhfs.com) were not added. tikstoryviewer.net, dmpro.app and fget.io could not be opened to confirm and were not added.
+
+Instagram:
+- instagramreelsdownload.org: "instagram reels downloader online" search; opened, Instagram Reel, video and photo downloader.
+
+TikTok:
+- sociavault.com: "tiktok profile viewer" search; opened, TikTok profile viewer showing a profile's latest videos, no login.
+- ssstik.onl: "ssstik new domain tiktok downloader" search; opened, SSSTik TikTok video downloader without watermark.
+- teradownloader.com: "tiktok video downloader" search; opened, TikTok downloader without watermark.
+- tikosa.app: "tiktok downloader no watermark" search; opened, TikTok HD video downloader without watermark.
+
 ## 2026-12-28
 
 ### From the Google Doc
