@@ -233,10 +233,14 @@
 0.0.0.0 www.fastvideossave.com
 0.0.0.0 fb0t.com
 0.0.0.0 www.fb0t.com
+0.0.0.0 fdown.vn
+0.0.0.0 www.fdown.vn
 0.0.0.0 feedsaver.app
 0.0.0.0 www.feedsaver.app
 0.0.0.0 fetchlify.com
 0.0.0.0 www.fetchlify.com
+0.0.0.0 flowchartai.tech
+0.0.0.0 www.flowchartai.tech
 0.0.0.0 flufi.me
 0.0.0.0 www.flufi.me
 0.0.0.0 fluxgrowth.io
@@ -379,6 +383,8 @@
 0.0.0.0 www.igreelssave.com
 0.0.0.0 igsave.online
 0.0.0.0 www.igsave.online
+0.0.0.0 igsaver.in
+0.0.0.0 www.igsaver.in
 0.0.0.0 igsnapinsta.com
 0.0.0.0 www.igsnapinsta.com
 0.0.0.0 igsneak.com
@@ -621,6 +627,8 @@
 0.0.0.0 www.iqsaved.com
 0.0.0.0 isave.video
 0.0.0.0 www.isave.video
+0.0.0.0 isaver.online
+0.0.0.0 www.isaver.online
 0.0.0.0 isnoop.com
 0.0.0.0 www.isnoop.com
 0.0.0.0 izoomer.app
@@ -909,6 +917,8 @@
 0.0.0.0 www.scrapier.io
 0.0.0.0 screenapp.io
 0.0.0.0 www.screenapp.io
+0.0.0.0 serp.software
+0.0.0.0 www.serp.software
 0.0.0.0 sfrom.net
 0.0.0.0 www.sfrom.net
 0.0.0.0 shadowly.app
@@ -1101,6 +1111,8 @@
 0.0.0.0 www.storistalker.com
 0.0.0.0 stormlikes.com
 0.0.0.0 www.stormlikes.com
+0.0.0.0 story-download.io
+0.0.0.0 www.story-download.io
 0.0.0.0 story-navigation.com
 0.0.0.0 www.story-navigation.com
 0.0.0.0 story-viewer.co
@@ -1117,6 +1129,8 @@
 0.0.0.0 www.storypv.com
 0.0.0.0 storysaver.net
 0.0.0.0 www.storysaver.net
+0.0.0.0 storysaver.top
+0.0.0.0 www.storysaver.top
 0.0.0.0 storyviewer.ai
 0.0.0.0 www.storyviewer.ai
 0.0.0.0 storyviewerfree.com
@@ -1151,6 +1165,8 @@
 0.0.0.0 www.thereelsdownloader.com
 0.0.0.0 thesnapinsta.com
 0.0.0.0 www.thesnapinsta.com
+0.0.0.0 thestoryviewer.com
+0.0.0.0 www.thestoryviewer.com
 0.0.0.0 tiktap.app
 0.0.0.0 www.tiktap.app
 0.0.0.0 toolifix.com
@@ -1207,6 +1223,8 @@
 0.0.0.0 www.vidbee.org
 0.0.0.0 viddown.net
 0.0.0.0 www.viddown.net
+0.0.0.0 videocatch.org
+0.0.0.0 www.videocatch.org
 0.0.0.0 videodropper.app
 0.0.0.0 www.videodropper.app
 0.0.0.0 videoflows.dev
@@ -1502,6 +1520,8 @@
 0.0.0.0 www.pockettok.com
 0.0.0.0 postowl.io
 0.0.0.0 www.postowl.io
+0.0.0.0 poviai.com
+0.0.0.0 www.poviai.com
 0.0.0.0 pptiktok.com
 0.0.0.0 www.pptiktok.com
 0.0.0.0 premierely.io
@@ -1618,6 +1638,8 @@
 0.0.0.0 www.snaptik.tw
 0.0.0.0 snaptik.vn
 0.0.0.0 www.snaptik.vn
+0.0.0.0 snaptik.ws
+0.0.0.0 www.snaptik.ws
 0.0.0.0 snaptikhd.org
 0.0.0.0 www.snaptikhd.org
 0.0.0.0 snaptikk.pro
@@ -1700,6 +1722,8 @@
 0.0.0.0 www.ssstoks.com
 0.0.0.0 sstiktokio.site
 0.0.0.0 www.sstiktokio.site
+0.0.0.0 sstiktoks.com
+0.0.0.0 www.sstiktoks.com
 0.0.0.0 ssvtiktok.com
 0.0.0.0 www.ssvtiktok.com
 0.0.0.0 stiktokio.com

@@ -2,6 +2,26 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-30
+
+### From the Google Doc
+
+Added 9 domains from the user's Google Doc "viewer-blocklist" (the Dec 30 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including igram.pk and thesnapinsta.com). No doc domains were skipped for the never-block list. Domains listed under both headings (fdown.vn, flowchartai.tech, thestoryviewer.com, videocatch.org) are filed under Instagram.
+
+- Instagram (8): fdown.vn, flowchartai.tech, igsaver.in, isaver.online, serp.software, storysaver.top, thestoryviewer.com, videocatch.org.
+- TikTok (1): poviai.com.
+
+### From web searches
+
+Added 3 domains found in today's searches. All other first-page results of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (igprivateview.com, lastfollowed.com, socialatoz.com) were not added. tikstoryviewer.net could not be opened to confirm and was not added.
+
+Instagram:
+- story-download.io: "instagram story downloader" search; opened, Instagram Story, Highlight, photo and video downloader, no login.
+
+TikTok:
+- snaptik.ws: "ssstik snaptik new mirror site tiktok downloader" search; opened, SSSTik/SnapTik TikTok video downloader without watermark.
+- sstiktoks.com: "ssstik snaptik new mirror site tiktok downloader" search; opened, SSSTikTok video downloader without watermark (MP4/MP3).
+
 ## 2026-12-29
 
 ### From the Google Doc
