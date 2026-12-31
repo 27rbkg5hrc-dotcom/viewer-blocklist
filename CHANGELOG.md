@@ -2,6 +2,27 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2026-12-31
+
+### From the Google Doc
+
+Added 10 domains from the user's Google Doc "viewer-blocklist" (the Dec 31 Meta Muse and Google Gemini sections; everything else in the doc was already on the list, including instaviewer.io). No doc domains were skipped for the never-block list. boost-social-media.com is listed under both headings and is filed under Instagram.
+
+- Instagram (9): bloomfollowers.com, boost-social-media.com, buy.fans, ddinstagram.com, gtrsocials.com, instagramez.com, instapvstories.com, ookfy.com, theanonyviewer.com.
+- TikTok (1): vxtiktok.com.
+
+### From web searches
+
+Added 4 domains found in today's searches. All other tool sites on the first page of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (metrik.social, profileviewonline.net, technerdiness.com, vanceai.com, elivestory.com, wipetok.com, fliflik.com, videoproc.com, anyrec.io, leawo.org, lastfollowed.com, rankup4u.com, edutechbuddy.com, saasondeal.com) were not added. iganonymous.io, tikstoryviewer.net, fintok.neocities.org, dev-tiktok.einzzcookie.org and dmpro.app could not be opened to confirm and were not added.
+
+Instagram:
+- stories-ig.io: "storiesig new site instagram story viewer" search; opened, anonymous Instagram Story viewer by username, no login.
+- storiesig.best: same search; opened, "StoriesIG Best" with a username box to view public Instagram profiles.
+- storiesinsta.org: same search; opened, StoriesIG viewer and saver for public Stories, Highlights, Reels, photos and videos.
+
+TikTok:
+- ssstik.health: "ssstik new site tiktok downloader mirror" search; opened, ssstik TikTok video downloader (MP4, audio, photos).
+
 ## 2026-12-30
 
 ### From the Google Doc

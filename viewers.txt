@@ -89,8 +89,12 @@
 0.0.0.0 www.bigbangram.com
 0.0.0.0 blastup.com
 0.0.0.0 www.blastup.com
+0.0.0.0 bloomfollowers.com
+0.0.0.0 www.bloomfollowers.com
 0.0.0.0 bolta.ai
 0.0.0.0 www.bolta.ai
+0.0.0.0 boost-social-media.com
+0.0.0.0 www.boost-social-media.com
 0.0.0.0 boostfluence.com
 0.0.0.0 www.boostfluence.com
 0.0.0.0 braveviewer.com
@@ -101,6 +105,8 @@
 0.0.0.0 www.budgetpixel.com
 0.0.0.0 bulkvideodownloader.app
 0.0.0.0 www.bulkvideodownloader.app
+0.0.0.0 buy.fans
+0.0.0.0 www.buy.fans
 0.0.0.0 buzzoid.com
 0.0.0.0 www.buzzoid.com
 0.0.0.0 byviewer.com
@@ -137,6 +143,8 @@
 0.0.0.0 www.creatorflow.so
 0.0.0.0 datatool.vip
 0.0.0.0 www.datatool.vip
+0.0.0.0 ddinstagram.com
+0.0.0.0 www.ddinstagram.com
 0.0.0.0 dfviewer.com
 0.0.0.0 www.dfviewer.com
 0.0.0.0 digiinte.com
@@ -309,6 +317,8 @@
 0.0.0.0 www.greatfon.net
 0.0.0.0 greenvideo.cc
 0.0.0.0 www.greenvideo.cc
+0.0.0.0 gtrsocials.com
+0.0.0.0 www.gtrsocials.com
 0.0.0.0 gwaa.net
 0.0.0.0 www.gwaa.net
 0.0.0.0 hammadi.dev
@@ -511,6 +521,8 @@
 0.0.0.0 www.instagram-story-download.net
 0.0.0.0 instagram.gwaa.net
 0.0.0.0 www.instagram.gwaa.net
+0.0.0.0 instagramez.com
+0.0.0.0 www.instagramez.com
 0.0.0.0 instagramreelsdownload.org
 0.0.0.0 www.instagramreelsdownload.org
 0.0.0.0 instagramsave.com
@@ -563,6 +575,8 @@
 0.0.0.0 www.instapv.xyz
 0.0.0.0 instapviewer.com
 0.0.0.0 www.instapviewer.com
+0.0.0.0 instapvstories.com
+0.0.0.0 www.instapvstories.com
 0.0.0.0 instaradar.app
 0.0.0.0 www.instaradar.app
 0.0.0.0 instasave.website
@@ -719,6 +733,8 @@
 0.0.0.0 www.online.fliflik.com
 0.0.0.0 online.hitpaw.com
 0.0.0.0 www.online.hitpaw.com
+0.0.0.0 ookfy.com
+0.0.0.0 www.ookfy.com
 0.0.0.0 oomol.com
 0.0.0.0 www.oomol.com
 0.0.0.0 owlglance.com
@@ -1071,6 +1087,8 @@
 0.0.0.0 www.stealthpeek.com
 0.0.0.0 storieanonimo.it
 0.0.0.0 www.storieanonimo.it
+0.0.0.0 stories-ig.io
+0.0.0.0 www.stories-ig.io
 0.0.0.0 stories-watch.io
 0.0.0.0 www.stories-watch.io
 0.0.0.0 storiesbig.com
@@ -1087,6 +1105,8 @@
 0.0.0.0 www.storiesdown.net
 0.0.0.0 storiesdown.org
 0.0.0.0 www.storiesdown.org
+0.0.0.0 storiesig.best
+0.0.0.0 www.storiesig.best
 0.0.0.0 storiesig.cc
 0.0.0.0 www.storiesig.cc
 0.0.0.0 storiesig.com
@@ -1103,6 +1123,8 @@
 0.0.0.0 www.storiesig.website
 0.0.0.0 storiesinsta.com
 0.0.0.0 www.storiesinsta.com
+0.0.0.0 storiesinsta.org
+0.0.0.0 www.storiesinsta.org
 0.0.0.0 storiesmask.com
 0.0.0.0 www.storiesmask.com
 0.0.0.0 storiins.com
@@ -1149,6 +1171,8 @@
 0.0.0.0 www.tapdl.com
 0.0.0.0 tareno.co
 0.0.0.0 www.tareno.co
+0.0.0.0 theanonyviewer.com
+0.0.0.0 www.theanonyviewer.com
 0.0.0.0 thegullahsociety.com
 0.0.0.0 www.thegullahsociety.com
 0.0.0.0 theick.art
@@ -1678,6 +1702,8 @@
 0.0.0.0 www.sssstiktok.org
 0.0.0.0 ssstik.com
 0.0.0.0 www.ssstik.com
+0.0.0.0 ssstik.health
+0.0.0.0 www.ssstik.health
 0.0.0.0 ssstik.io
 0.0.0.0 www.ssstik.io
 0.0.0.0 ssstik.it
@@ -2084,6 +2110,8 @@
 0.0.0.0 www.viewtiktok.com
 0.0.0.0 vmake.ai
 0.0.0.0 www.vmake.ai
+0.0.0.0 vxtiktok.com
+0.0.0.0 www.vxtiktok.com
 0.0.0.0 watchwithoutapp.com
 0.0.0.0 www.watchwithoutapp.com
 0.0.0.0 watermarkremover.io
