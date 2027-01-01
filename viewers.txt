@@ -29,6 +29,8 @@
 0.0.0.0 www.andadownloader.com
 0.0.0.0 anonigview.com
 0.0.0.0 www.anonigview.com
+0.0.0.0 anonim-story.com
+0.0.0.0 www.anonim-story.com
 0.0.0.0 anonimogram.com
 0.0.0.0 www.anonimogram.com
 0.0.0.0 anonimostories.com
@@ -49,10 +51,16 @@
 0.0.0.0 www.anonygram.com
 0.0.0.0 anonyig.com
 0.0.0.0 www.anonyig.com
+0.0.0.0 anonyig.info
+0.0.0.0 www.anonyig.info
+0.0.0.0 anonyig.io
+0.0.0.0 www.anonyig.io
 0.0.0.0 anonyig.net
 0.0.0.0 www.anonyig.net
 0.0.0.0 anonyig.org
 0.0.0.0 www.anonyig.org
+0.0.0.0 anonyig.pro
+0.0.0.0 www.anonyig.pro
 0.0.0.0 anonymousinstagramstoryviewer.com
 0.0.0.0 www.anonymousinstagramstoryviewer.com
 0.0.0.0 anonymousstoriesviewer.com
@@ -327,6 +335,8 @@
 0.0.0.0 www.handlehaul.com
 0.0.0.0 hdclipdownloader.com
 0.0.0.0 www.hdclipdownloader.com
+0.0.0.0 hermoso.ai
+0.0.0.0 www.hermoso.ai
 0.0.0.0 hhhins.com
 0.0.0.0 www.hhhins.com
 0.0.0.0 hideviewer.com
@@ -377,6 +387,8 @@
 0.0.0.0 www.igprivateviewer.com
 0.0.0.0 igpvstory.com
 0.0.0.0 www.igpvstory.com
+0.0.0.0 igram-iota.vercel.app
+0.0.0.0 www.igram-iota.vercel.app
 0.0.0.0 igram.io
 0.0.0.0 www.igram.io
 0.0.0.0 igram.pk
@@ -403,6 +415,8 @@
 0.0.0.0 www.igspy.click
 0.0.0.0 igstalker.com
 0.0.0.0 www.igstalker.com
+0.0.0.0 igstory.info
+0.0.0.0 www.igstory.info
 0.0.0.0 igstoryview.live
 0.0.0.0 www.igstoryview.live
 0.0.0.0 igstoryviewer.io
@@ -481,6 +495,8 @@
 0.0.0.0 www.insta-stories-view.com
 0.0.0.0 insta-stories-viewer.com
 0.0.0.0 www.insta-stories-viewer.com
+0.0.0.0 insta-stories-viewer.website
+0.0.0.0 www.insta-stories-viewer.website
 0.0.0.0 insta-stories.io
 0.0.0.0 www.insta-stories.io
 0.0.0.0 insta-story-viewer.io
@@ -511,6 +527,8 @@
 0.0.0.0 www.instadp.dev
 0.0.0.0 instadp.io
 0.0.0.0 www.instadp.io
+0.0.0.0 instafetch.pages.dev
+0.0.0.0 www.instafetch.pages.dev
 0.0.0.0 instafinsta.app
 0.0.0.0 www.instafinsta.app
 0.0.0.0 instafollowers.co
@@ -585,6 +603,8 @@
 0.0.0.0 www.instasaved.net
 0.0.0.0 instasaveonline.com
 0.0.0.0 www.instasaveonline.com
+0.0.0.0 instasavepro.com
+0.0.0.0 www.instasavepro.com
 0.0.0.0 instasaver.io
 0.0.0.0 www.instasaver.io
 0.0.0.0 instaspy.ai
@@ -605,6 +625,8 @@
 0.0.0.0 www.instasupersave.com
 0.0.0.0 instatools.net
 0.0.0.0 www.instatools.net
+0.0.0.0 instatube.pages.dev
+0.0.0.0 www.instatube.pages.dev
 0.0.0.0 instaveil.com
 0.0.0.0 www.instaveil.com
 0.0.0.0 instavideodl.com
@@ -635,6 +657,8 @@
 0.0.0.0 www.insviewers.pages.dev
 0.0.0.0 inviziogram.com
 0.0.0.0 www.inviziogram.com
+0.0.0.0 invodownloader.com
+0.0.0.0 www.invodownloader.com
 0.0.0.0 iodown.com
 0.0.0.0 www.iodown.com
 0.0.0.0 iqsaved.com
@@ -681,6 +705,8 @@
 0.0.0.0 www.maketoolz.com
 0.0.0.0 mcp.fastsaver.io
 0.0.0.0 www.mcp.fastsaver.io
+0.0.0.0 mediasaverpro.com
+0.0.0.0 www.mediasaverpro.com
 0.0.0.0 megastory.com
 0.0.0.0 www.megastory.com
 0.0.0.0 megastory.io
@@ -753,6 +779,8 @@
 0.0.0.0 www.peekstoryviewer.com
 0.0.0.0 peekviewer.com
 0.0.0.0 www.peekviewer.com
+0.0.0.0 pegaclip.com.br
+0.0.0.0 www.pegaclip.com.br
 0.0.0.0 penguinradar.com
 0.0.0.0 www.penguinradar.com
 0.0.0.0 picnob.com
@@ -857,6 +885,10 @@
 0.0.0.0 www.reelsdl.net
 0.0.0.0 reelsdown.app
 0.0.0.0 www.reelsdown.app
+0.0.0.0 reelsdownloader.org
+0.0.0.0 www.reelsdownloader.org
+0.0.0.0 reelsnap.in
+0.0.0.0 www.reelsnap.in
 0.0.0.0 reelsvideo.io
 0.0.0.0 www.reelsvideo.io
 0.0.0.0 reepl.io
@@ -873,6 +905,8 @@
 0.0.0.0 www.save-from-insta.com
 0.0.0.0 save-o-gram.com
 0.0.0.0 www.save-o-gram.com
+0.0.0.0 saveallreel.cc
+0.0.0.0 www.saveallreel.cc
 0.0.0.0 saveanything.app
 0.0.0.0 www.saveanything.app
 0.0.0.0 savebylink.com
@@ -883,6 +917,8 @@
 0.0.0.0 www.saveclipx.com
 0.0.0.0 savecontent.me
 0.0.0.0 www.savecontent.me
+0.0.0.0 savedeck.vercel.app
+0.0.0.0 www.savedeck.vercel.app
 0.0.0.0 savedock.pro
 0.0.0.0 www.savedock.pro
 0.0.0.0 savefromins.com
@@ -1031,6 +1067,8 @@
 0.0.0.0 www.socialdeck.ai
 0.0.0.0 socialdownloader.space
 0.0.0.0 www.socialdownloader.space
+0.0.0.0 socialdownloading.com
+0.0.0.0 www.socialdownloading.com
 0.0.0.0 socialecho.net
 0.0.0.0 www.socialecho.net
 0.0.0.0 socialfollower.co.uk
@@ -1191,6 +1229,8 @@
 0.0.0.0 www.thesnapinsta.com
 0.0.0.0 thestoryviewer.com
 0.0.0.0 www.thestoryviewer.com
+0.0.0.0 tickless.vercel.app
+0.0.0.0 www.tickless.vercel.app
 0.0.0.0 tiktap.app
 0.0.0.0 www.tiktap.app
 0.0.0.0 toolifix.com
@@ -1251,6 +1291,8 @@
 0.0.0.0 www.videocatch.org
 0.0.0.0 videodropper.app
 0.0.0.0 www.videodropper.app
+0.0.0.0 videodropper.vercel.app
+0.0.0.0 www.videodropper.vercel.app
 0.0.0.0 videoflows.dev
 0.0.0.0 www.videoflows.dev
 0.0.0.0 videosaver.app
@@ -1277,6 +1319,10 @@
 0.0.0.0 www.vidssave.com
 0.0.0.0 view-ig-story.com
 0.0.0.0 www.view-ig-story.com
+0.0.0.0 view-stories.io
+0.0.0.0 www.view-stories.io
+0.0.0.0 viewanony.com
+0.0.0.0 www.viewanony.com
 0.0.0.0 viewhighlights.com
 0.0.0.0 www.viewhighlights.com
 0.0.0.0 viewprivateprofiles.com
@@ -1299,6 +1345,8 @@
 0.0.0.0 www.virev.ai
 0.0.0.0 vxinstagram.com
 0.0.0.0 www.vxinstagram.com
+0.0.0.0 wallo.io
+0.0.0.0 www.wallo.io
 0.0.0.0 watchinsta.com
 0.0.0.0 www.watchinsta.com
 0.0.0.0 wave.video
@@ -1329,6 +1377,8 @@
 0.0.0.0 www.ytdownloaderhub.com
 0.0.0.0 zeemo.ai
 0.0.0.0 www.zeemo.ai
+0.0.0.0 ziploot.vercel.app
+0.0.0.0 www.ziploot.vercel.app
 
 # --- TikTok viewers ---
 0.0.0.0 1lookup.io
@@ -1337,8 +1387,12 @@
 0.0.0.0 www.1tiktokdownloader.com
 0.0.0.0 a-z.tools
 0.0.0.0 www.a-z.tools
+0.0.0.0 ahmatrix-tkvideo.netlify.app
+0.0.0.0 www.ahmatrix-tkvideo.netlify.app
 0.0.0.0 allinonedownloader.com
 0.0.0.0 www.allinonedownloader.com
+0.0.0.0 allsaverpro.com
+0.0.0.0 www.allsaverpro.com
 0.0.0.0 alltikk.com
 0.0.0.0 www.alltikk.com
 0.0.0.0 analisa.io
@@ -1451,6 +1505,8 @@
 0.0.0.0 www.freetik.co
 0.0.0.0 freetools.im
 0.0.0.0 www.freetools.im
+0.0.0.0 freshonlinetools.vercel.app
+0.0.0.0 www.freshonlinetools.vercel.app
 0.0.0.0 fromtik.net
 0.0.0.0 www.fromtik.net
 0.0.0.0 getafollower.com
@@ -1538,6 +1594,8 @@
 0.0.0.0 www.peekprofile.com
 0.0.0.0 peektok.net
 0.0.0.0 www.peektok.net
+0.0.0.0 pegadescarga.com
+0.0.0.0 www.pegadescarga.com
 0.0.0.0 petdii.com
 0.0.0.0 www.petdii.com
 0.0.0.0 pockettok.com
@@ -1582,6 +1640,8 @@
 0.0.0.0 www.savethat.video
 0.0.0.0 savetik.app
 0.0.0.0 www.savetik.app
+0.0.0.0 savetik.cc
+0.0.0.0 www.savetik.cc
 0.0.0.0 savetik.co
 0.0.0.0 www.savetik.co
 0.0.0.0 savetik.net
@@ -1614,6 +1674,8 @@
 0.0.0.0 www.snapsave.onl
 0.0.0.0 snaptik.app
 0.0.0.0 www.snaptik.app
+0.0.0.0 snaptik.center
+0.0.0.0 www.snaptik.center
 0.0.0.0 snaptik.ch
 0.0.0.0 www.snaptik.ch
 0.0.0.0 snaptik.co.com
@@ -1630,6 +1692,8 @@
 0.0.0.0 www.snaptik.gd
 0.0.0.0 snaptik.gdn
 0.0.0.0 www.snaptik.gdn
+0.0.0.0 snaptik.info.pl
+0.0.0.0 www.snaptik.info.pl
 0.0.0.0 snaptik.io
 0.0.0.0 www.snaptik.io
 0.0.0.0 snaptik.kim
@@ -1856,6 +1920,8 @@
 0.0.0.0 www.tikoff.net
 0.0.0.0 tikosa.app
 0.0.0.0 www.tikosa.app
+0.0.0.0 tikpeek.net
+0.0.0.0 www.tikpeek.net
 0.0.0.0 tikpink.com
 0.0.0.0 www.tikpink.com
 0.0.0.0 tikporter.com
@@ -2008,6 +2074,8 @@
 0.0.0.0 www.tokportal.com
 0.0.0.0 tokstoryviewer.net
 0.0.0.0 www.tokstoryviewer.net
+0.0.0.0 toktoolset.com
+0.0.0.0 www.toktoolset.com
 0.0.0.0 tokupgrade.com
 0.0.0.0 www.tokupgrade.com
 0.0.0.0 tokvade.com
@@ -2092,6 +2160,8 @@
 0.0.0.0 www.videodownloader.so
 0.0.0.0 videotik.download
 0.0.0.0 www.videotik.download
+0.0.0.0 vidgap.org
+0.0.0.0 www.vidgap.org
 0.0.0.0 vidnice.com
 0.0.0.0 www.vidnice.com
 0.0.0.0 vidsaver.xyz

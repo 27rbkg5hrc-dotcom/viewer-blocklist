@@ -2,6 +2,29 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2027-01-01
+
+### From the Google Doc
+
+Added 29 domains from the user's Google Doc "viewer-blocklist" (the Jan 1 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings (reelsdownloader.org, saveallreel.cc, savedeck.vercel.app, socialdownloading.com, tickless.vercel.app, videodropper.vercel.app, wallo.io, ziploot.vercel.app) are filed under Instagram.
+
+- Instagram (21): anonyig.pro, igram-iota.vercel.app, igstory.info, insta-stories-viewer.website, instafetch.pages.dev, instasavepro.com, instatube.pages.dev, invodownloader.com, mediasaverpro.com, pegaclip.com.br, reelsdownloader.org, reelsnap.in, saveallreel.cc, savedeck.vercel.app, socialdownloading.com, tickless.vercel.app, videodropper.vercel.app, view-stories.io, viewanony.com, wallo.io, ziploot.vercel.app.
+- TikTok (8): ahmatrix-tkvideo.netlify.app, allsaverpro.com, freshonlinetools.vercel.app, pegadescarga.com, savetik.cc, tikpeek.net, toktoolset.com, vidgap.org.
+
+### From web searches
+
+Added 6 domains found in today's searches. All other tool sites on the first page of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (blinkviewer.com, guru99.com, geelark.com, profileviewonline.net, technerdiness.com, techcult.com, alternativeto.net, videoproc.com, anyrec.io, wipetok.com, fliflik.com, saasoutro.com and similar) were not added. tikstoryviewer.net and snaptik.agency could not be opened to confirm and were not added.
+
+Instagram:
+- hermoso.ai: "instagram profile viewer" search; opened, Instagram Profile Viewer tool page with a username search showing public profiles and recent posts.
+- anonim-story.com: "anonyig mirror instagram story viewer" search; opened, AnonyIG viewer with username input for public stories, highlights, reels.
+- anonyig.info: same search; opened, Instagram Story, Highlights and Reels viewer by username.
+- anonyig.io: same search; opened, "Get Stories" Instagram story viewer and downloader by username.
+
+TikTok:
+- snaptik.info.pl: "snaptik new domain tiktok downloader" search; opened, SnapTik TikTok downloader with link box (MP4, HD, MP3).
+- snaptik.center: same search; result titled "Snaptik", opened, redirects to the snaptik.agency SnapTik downloader.
+
 ## 2026-12-31
 
 ### From the Google Doc
