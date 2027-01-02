@@ -2,6 +2,29 @@
 
 Newest first. Each entry lists the domains added or removed and why.
 
+## 2027-01-02
+
+### From the Google Doc
+
+Added 14 domains from the user's Google Doc "viewer-blocklist" (the Jan 2 Meta Muse and Google Gemini sections; everything else in the doc was already on the list). No doc domains were skipped for the never-block list. Domains listed under both headings (greediersocialmedia.co.uk, ilovesocial.net, ilovesocials.com) are filed under Instagram.
+
+- Instagram (12): blooup.com, greediersocialmedia.co.uk, ilovenowatermark.online, ilovesocial.net, ilovesocials.com, increator.app, insta-stories-viewer.de, instagram-video-0kjc.onrender.com, picuki.it.com, picuki.to, socipro.com, storiesig.pl.
+- TikTok (2): removesorawatermark.online, tiktokviewer2.vercel.app.
+
+### From web searches
+
+Added 6 domains found in today's searches. All other tool sites on the first page of the standard searches were already on the list. Review blogs and sites without a viewer or downloader (metrik.social, wipetok.com and similar) were not added.
+
+Instagram:
+- ighighlightsviewer.com: "instagram highlights viewer" search; opened, Instagram highlight viewer and downloader by username or highlight link.
+- storiesigapp.com: "storiesig new domain instagram story viewer" search; opened, anonymous web-based Instagram story viewer.
+
+TikTok:
+- hicreator.ai: "anonymous tiktok viewer" search; opened, TikTok Profile Viewer tool page showing public profiles and playable, downloadable videos.
+- vidsnap.net: "ssstik alternative tiktok downloader mirror" search; opened, TikTok video downloader (MP4, HD), also supports Instagram.
+- ssave.cc: same search; opened, TikTok downloader without watermark, with an Instagram download page.
+- tikstoryviewer.net: "tiktok story viewer without account" search; result titled "Anonymous TikTok Story Viewer — Watch & Download Stories". Could not be opened (robots.txt unreachable), added based on the result page being a dedicated viewer.
+
 ## 2027-01-01
 
 ### From the Google Doc
